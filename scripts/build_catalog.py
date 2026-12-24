@@ -11,7 +11,8 @@ import struct
 from urllib.parse import urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GALLERY = "https://noumi.ai/resources/memes"
+LIBRARY = "https://noumi.ai/resources"
+REPOSITORY = "https://github.com/noumi-ai/project-memes"
 RESOURCES = "https://github.com/noumi-ai/presales-resources"
 SKILLS = "https://github.com/noumi-ai/presales-skills"
 FEATURED = ("small-custom-migration", "scoring-bid-shift", "workshop-empty-chair")
@@ -29,18 +30,15 @@ def markdown(value):
     return re.sub(r"([\\`*_[\]<>|])", r"\\\1", normalized)
 
 
-def gallery_url(path="", slug="", placement=""):
-    url = f"{GALLERY}/{path}" if path else GALLERY
-    query = {"meme": slug} if slug else {}
-    if placement:
-        query.update(
-            utm_source="github-project-memes",
-            utm_medium="referral",
-            utm_campaign="project-memes",
-            utm_content=placement,
-        )
-    return f"{url}?{urlencode(query)}" if query else url
-
+def resource_url(path, placement):
+    url = f"{LIBRARY}/{path}" if path else LIBRARY
+    query = urlencode({
+        "utm_source": "github-project-memes",
+        "utm_medium": "referral",
+        "utm_campaign": "project-memes",
+        "utm_content": placement,
+    })
+    return f"{url}?{query}"
 
 def preview(entry, prefix):
     return f"[![{markdown(entry['alt'])}]({prefix}{entry['preview']})]({prefix}{entry['image']})"
@@ -107,6 +105,8 @@ def make_readme(catalogue, categories, groups):
         "Find a familiar moment from sales engineering, bids and proposals, business analysis, or project delivery. "
         "Choose a role below, then select an image to open the full-size PNG.",
         "",
+        f"[Explore free presales templates on Noumi]({resource_url('', 'readme-library')})",
+        "",
         "## Find memes by role",
         "",
         "| Collection | What you’ll find | Images |",
@@ -130,7 +130,7 @@ def make_readme(catalogue, categories, groups):
         "",
         "Noumi is LangCore’s AI workspace for teams that scope, sell, and deliver complex client projects.",
         "",
-        f"- [Noumi Project Memes web gallery]({gallery_url(placement='readme')})",
+        f"- [Browse AI skills and worked examples on Noumi]({resource_url('ai-skills', 'readme-ai-skills')})",
         f"- [Free presales templates and resources]({RESOURCES})",
         f"- [Installable presales AI agent skills]({SKILLS})",
         "",
@@ -144,7 +144,6 @@ def make_category(category, entries):
     role = category["key"]
     slug = category["slug"]
     resource_label, resource_path = RELATED[role]
-    resource_url = f"{RESOURCES}/blob/main/docs/{resource_path}.md" if resource_path else RESOURCES
     heading = f"{category['heading']} Memes"
     lines = [
         f"# {heading}",
@@ -152,7 +151,7 @@ def make_category(category, entries):
         f"{category['description']} This collection has {len(entries)} images. Select a preview to open the original PNG.",
         "",
         f"[All Project Memes](../README.md#find-memes-by-role) · "
-        f"[{heading} on Noumi]({gallery_url(slug, placement='role-' + slug)})",
+        f"[{resource_label} on Noumi]({resource_url(resource_path, 'role-' + slug)})",
         "",
         "| Preview | Scenario | Image |",
         "| --- | --- | --- |",
@@ -162,10 +161,9 @@ def make_category(category, entries):
         lines.append(
             f"| {preview(entry, '../')} | **{markdown(entry['title'])}**<br>"
             f"{markdown(entry['hook'])}<br>Topics: {markdown(tags)} | "
-            f"[PNG](../{entry['image']}) · "
-            f"[On Noumi]({gallery_url(slug, entry['slug'], 'meme-' + slug)}) |"
+            f"[PNG](../{entry['image']}) |"
         )
-    lines.extend(["", f"For the work itself, see [{resource_label}]({resource_url}).", ""])
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -208,21 +206,21 @@ def make_llms(categories, groups):
         "",
         "## Catalogue",
         "",
-        f"- [All Project Memes]({GALLERY}): Official web gallery.",
-        "- [Repository catalogue](https://github.com/noumi-ai/project-memes/blob/main/catalog.json): "
+        f"- [All Project Memes]({REPOSITORY}): Browse the collection and open each original PNG.",
+        f"- [Repository catalogue]({REPOSITORY}/blob/main/catalog.json): "
         "Image descriptions, file locations, topics, and source records.",
     ]
     for role, entries in groups.items():
         category = categories[role]
         lines.append(
-            f"- [{category['heading']} Memes]({gallery_url(category['slug'])}): "
+            f"- [{category['heading']} Memes]({REPOSITORY}/blob/main/docs/{category['slug']}.md): "
             f"{len(entries)} images. {category['description']}"
         )
     lines.extend([
         "",
         "## Related resources",
         "",
-        f"- [Presales resources]({RESOURCES}): Templates and worked examples.",
+        f"- [Noumi Free Library]({LIBRARY}): Templates and worked examples.",
         f"- [Presales skills]({SKILLS}): Installable workflows for AI agents.",
         "",
     ])

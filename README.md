@@ -2,6 +2,8 @@
 
 Noumi’s collection of 125 workplace memes covers what happens between the first demo and go-live. Find a familiar moment from sales engineering, bids and proposals, business analysis, or project delivery. Choose a role below, then select an image to open the full-size PNG.
 
+[Explore free presales templates on Noumi](https://noumi.ai/resources?utm_source=github-project-memes&utm_medium=referral&utm_campaign=project-memes&utm_content=readme-library)
+
 ## Find memes by role
 
 | Collection | What you’ll find | Images |
@@ -23,7 +25,7 @@ Noumi’s collection of 125 workplace memes covers what happens between the firs
 
 Noumi is LangCore’s AI workspace for teams that scope, sell, and deliver complex client projects.
 
-- [Noumi Project Memes web gallery](https://noumi.ai/resources/memes?utm_source=github-project-memes&utm_medium=referral&utm_campaign=project-memes&utm_content=readme)
+- [Browse AI skills and worked examples on Noumi](https://noumi.ai/resources/ai-skills?utm_source=github-project-memes&utm_medium=referral&utm_campaign=project-memes&utm_content=readme-ai-skills)
 - [Free presales templates and resources](https://github.com/noumi-ai/presales-resources)
 - [Installable presales AI agent skills](https://github.com/noumi-ai/presales-skills)
 
