@@ -15,7 +15,14 @@ LIBRARY = "https://noumi.ai/resources"
 REPOSITORY = "https://github.com/noumi-ai/project-memes"
 RESOURCES = "https://github.com/noumi-ai/presales-resources"
 SKILLS = "https://github.com/noumi-ai/presales-skills"
-FEATURED = ("small-custom-migration", "scoring-bid-shift", "workshop-empty-chair")
+OPENING_PAIR = ("small-custom-migration", "bid-manager-friday-tender")
+ROLE_HIGHLIGHTS = {
+    "presales": ("sso-lost-visitor-claim", "two-links-one-trench"),
+    "bid": ("scoring-bid-shift", "portal-filename-spaces"),
+    "ba": ("workshop-empty-chair", "spiderman-brd-swimlane"),
+    "pm": ("every-milestone-red", "failover-pass-green"),
+    "cross-role": ("meeting-search", "dashboard-manual-feed"),
+}
 RELATED = {
     "presales": ("Prepare a customer demo", "demo-storytelling"),
     "bid": ("Review RFP requirements and evidence", "rfp-security-compliance"),
@@ -40,8 +47,28 @@ def resource_url(path, placement):
     })
     return f"{url}?{query}"
 
-def preview(entry, prefix):
-    return f"[![{markdown(entry['alt'])}]({prefix}{entry['preview']})]({prefix}{entry['image']})"
+
+def image_row(entries, prefix):
+    images = []
+    ratios = [entry["width"] / entry["height"] for entry in entries]
+    if len(entries) == 1:
+        widths = [48]
+    else:
+        # Share a row height while allowing for the space between links.
+        first = round(97 * ratios[0] / sum(ratios))
+        widths = [first, 97 - first]
+    for entry, width in zip(entries, widths):
+        alt = escape(entry["alt"], quote=True)
+        images.append(
+            f'  <a href="{prefix}{entry["image"]}"><img src="{prefix}{entry["preview"]}" '
+            f'width="{width}%" alt="{alt}"></a>'
+        )
+    return "<p>\n" + "\n".join(images) + "\n</p>"
+
+
+def caption(entry, prefix):
+    title = markdown(entry["title"])
+    return f'- [{title}]({prefix}{entry["image"]}) · {markdown(entry["hook"])}'
 
 
 def validate(catalogue):
@@ -99,40 +126,46 @@ def validate(catalogue):
 def make_readme(catalogue, categories, groups):
     entries = {entry["slug"]: entry for entry in catalogue["entries"]}
     lines = [
+        '<img src="assets/project-memes-banner.png" width="100%" alt="">',
+        "",
         "# Project Memes for Client-Facing Teams",
         "",
-        f"Noumi’s collection of {len(entries)} workplace memes covers what happens between the first demo and go-live. "
-        "Find a familiar moment from sales engineering, bids and proposals, business analysis, or project delivery. "
-        "Choose a role below, then select an image to open the full-size PNG.",
-        "",
-        f"[Explore free presales templates on Noumi]({resource_url('', 'readme-library')})",
+        f"{len(entries)} workplace memes about live demos, RFP deadlines, thorny requirements, and go-live plans. "
+        "Pick a role to see the full collection or click any image to open the original PNG.",
         "",
         "## Find memes by role",
         "",
-        "| Collection | What you’ll find | Images |",
-        "| --- | --- | ---: |",
+        " · ".join(
+            f"[{markdown(category['heading'])}](#{category['heading'].lower().replace(' & ', '--').replace(' ', '-')}-memes)"
+            for category in categories.values()
+        ),
+        "",
+        *gallery_rows([entries[slug] for slug in OPENING_PAIR], ""),
+        f"[Find free templates for the real project on Noumi]({resource_url('', 'readme-featured')})",
+        "",
     ]
     for role, category in categories.items():
-        lines.append(
-            f"| [{markdown(category['heading'])} Memes](docs/{category['slug']}.md) | "
-            f"{markdown(category['description'])} | {len(groups[role])} |"
-        )
+        highlights = [entries[slug] for slug in ROLE_HIGHLIGHTS[role]]
+        if any(entry["role"] != role for entry in highlights):
+            raise ValueError(f"Homepage highlight assigned to the wrong role: {role}")
+        heading = f"{category['heading']} Memes"
+        lines.extend([
+            f"## {heading}",
+            "",
+            markdown(category["description"]),
+            "",
+            *gallery_rows(highlights, ""),
+            f"[Browse all {len(groups[role])}](docs/{category['slug']}.md)",
+            "",
+        ])
     lines.extend([
-        "",
-        "## A few from the collection",
-        "",
-        "| A “tiny” migration | The wrong answer gets all the attention | A missing stakeholder |",
-        "| --- | --- | --- |",
-        "| " + " | ".join(preview(entries[slug], "") for slug in FEATURED) + " |",
-        "| " + " | ".join(markdown(entries[slug]["hook"]) for slug in FEATURED) + " |",
-        "",
-        "## More from Noumi",
+        "## Free templates and workflows from Noumi",
         "",
         "Noumi is LangCore’s AI workspace for teams that scope, sell, and deliver complex client projects.",
         "",
+        f"- [Free templates for demos, proposals, and client handoffs]({resource_url('', 'readme-library')})",
         f"- [Browse AI skills and worked examples on Noumi]({resource_url('ai-skills', 'readme-ai-skills')})",
-        f"- [Free presales templates and resources]({RESOURCES})",
-        f"- [Installable presales AI agent skills]({SKILLS})",
+        f"- [Installable presales AI agent skills]({SKILLS}) · [Presales resources on GitHub]({RESOURCES})",
         "",
         "[Image credits and permissions](CREDITS.md) · [Machine-readable catalogue](catalog.json)",
         "",
@@ -140,31 +173,39 @@ def make_readme(catalogue, categories, groups):
     return "\n".join(lines)
 
 
+def gallery_rows(entries, prefix):
+    lines = []
+    for index in range(0, len(entries), 2):
+        pair = entries[index:index + 2]
+        lines.extend([image_row(pair, prefix), "", *(caption(entry, prefix) for entry in pair), ""])
+    return lines
+
+
 def make_category(category, entries):
     role = category["key"]
     slug = category["slug"]
     resource_label, resource_path = RELATED[role]
-    heading = f"{category['heading']} Memes"
-    lines = [
-        f"# {heading}",
+    featured = set(ROLE_HIGHLIGHTS[role])
+    picks = [entry for entry in entries if entry["slug"] in featured]
+    rest = [entry for entry in entries if entry["slug"] not in featured]
+    return "\n".join([
+        f"# {category['seoTitle']}",
         "",
-        f"{category['description']} This collection has {len(entries)} images. Select a preview to open the original PNG.",
+        f"{category['description']} Browse {len(entries)} images in this collection and select any preview for the original PNG.",
         "",
-        f"[All Project Memes](../README.md#find-memes-by-role) · "
+        "[All Project Memes](../README.md#find-memes-by-role) · [Full gallery](#full-gallery)",
+        "",
+        "## Featured memes",
+        "",
+        *gallery_rows(picks, "../"),
         f"[{resource_label} on Noumi]({resource_url(resource_path, 'role-' + slug)})",
         "",
-        "| Preview | Scenario | Image |",
-        "| --- | --- | --- |",
-    ]
-    for entry in entries:
-        tags = ", ".join(entry["tags"])
-        lines.append(
-            f"| {preview(entry, '../')} | **{markdown(entry['title'])}**<br>"
-            f"{markdown(entry['hook'])}<br>Topics: {markdown(tags)} | "
-            f"[PNG](../{entry['image']}) |"
-        )
-    lines.append("")
-    return "\n".join(lines)
+        "## Full gallery",
+        "",
+        *gallery_rows(rest, "../"),
+        "[Back to all roles](../README.md#find-memes-by-role) · [Image credits](../CREDITS.md)",
+        "",
+    ])
 
 
 def make_credits(categories, groups):

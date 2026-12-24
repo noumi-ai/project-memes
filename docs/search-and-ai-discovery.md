@@ -21,10 +21,12 @@ The README states who the collection is for, what it contains, and how to open t
 
 ## Traffic to Noumi
 
-The repository’s About link and top README link open Noumi’s public Free Library. The role pages lead to relevant, live destinations by topic. Reader-facing links use `utm_source=github-project-memes`, `utm_medium=referral`, and `utm_campaign=project-memes`. The `utm_content` value identifies the About link, README placement, or role page. In PostHog, use this source and campaign to segment arrivals. Keep arrival, signup, and first product use distinct.
+The repository’s About link and the README link beneath the first two memes open Noumi’s public Free Library. The role pages lead to relevant, live destinations by topic. Reader-facing links use `utm_source=github-project-memes`, `utm_medium=referral`, and `utm_campaign=project-memes`. The `utm_content` value identifies the About link, README placement, or role page. In PostHog, use this source and campaign to segment arrivals. Keep arrival, signup, and first product use distinct.
 
 ## Website metadata and measurement
 
-The Noumi website owns canonical HTML, search titles, summaries, Open Graph and X previews, structured data, and sitemap inclusion for its gallery. GitHub owns the repository’s HTML and metadata. The text index describes the repository and its public files.
+GitHub builds the repository’s HTML from Markdown and generates document titles. The repository can set its About description, topics, homepage link, and one repository-wide social preview. Category pages have independent URLs and H1s. Their HTML metadata comes from GitHub.
+
+The website gallery controls its search titles, descriptions, canonical URLs, Open Graph and X previews, JSON-LD, and sitemap entries. These checks belong to the website release. The text index describes the repository and its public files.
 
 Before publishing the website gallery, verify clean canonicals, distinct titles and summaries, working share images, schema matching the visible items, and a sitemap restricted to live indexable routes. After publication, use Search Console to monitor the website meme URLs and record AI citations by the exact cited URL. Track mentions separately from citations.
