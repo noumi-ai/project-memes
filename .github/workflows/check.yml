@@ -1,0 +1,14 @@
+name: Check catalogue
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify catalogue and image files
+        run: python3 scripts/build_catalog.py --check

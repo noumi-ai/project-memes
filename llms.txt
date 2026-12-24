@@ -1,0 +1,18 @@
+# Noumi Project Memes
+
+> A collection of 125 client-project memes from Noumi, an AI workspace for teams that scope, sell, and deliver complex client projects. The repository catalogues images by role. Each listing includes an English title, a caption, and a description of the image.
+
+## Catalogue
+
+- [All Project Memes](https://noumi.ai/resources/memes): Official web gallery.
+- [Repository catalogue](https://github.com/noumi-ai/project-memes/blob/main/catalog.json): Image descriptions, file locations, topics, and source records.
+- [Sales Engineer Memes](https://noumi.ai/resources/memes/presales): 36 images. Memes for sales engineers and solution consultants about live demos, technical discovery and the promises made on sales calls.
+- [RFP & Proposal Memes](https://noumi.ai/resources/memes/bid-and-proposal): 32 images. RFP and proposal memes about Friday tender drops, bid decisions, security questionnaires and the last minutes before submission.
+- [Business Analyst Memes](https://noumi.ai/resources/memes/business-analyst): 26 images. Memes for business analysts about requirements workshops, conflicting stakeholder requests and tracing scope through delivery.
+- [Project Manager Memes](https://noumi.ai/resources/memes/project-management): 21 images. Project management memes about scope creep, delivery handoffs and the quiet optimism of a go-live plan.
+- [Cross-Role Memes](https://noumi.ai/resources/memes/cross-role): 10 images. Memes about the meetings and handoffs that bring client project teams together.
+
+## Related resources
+
+- [Presales resources](https://github.com/noumi-ai/presales-resources): Templates and worked examples.
+- [Presales skills](https://github.com/noumi-ai/presales-skills): Installable workflows for AI agents.

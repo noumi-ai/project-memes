@@ -1,0 +1,3697 @@
+{
+  "entries": [
+    {
+      "id": "L01",
+      "version": "v2-7e631643",
+      "batch": 0,
+      "slug": "bid-manager-friday-tender",
+      "role": "bid",
+      "title": "Friday 4:45 PM tender drop",
+      "hook": "Do weekends count as business days now?",
+      "alt": "Elmo raises both arms in flames beneath “Friday, 4:45 PM. 220 pages. Due Monday noon.”",
+      "tags": [
+        "Bid Manager",
+        "tender",
+        "RFP",
+        "Friday",
+        "deadline"
+      ],
+      "width": 1074,
+      "height": 792,
+      "image": "memes/bid-and-proposal/bid-manager-friday-tender.png",
+      "imageSha256": "8744188ed0b99daf49b17c94f4da4db6defe20b1d461e8eb713655133160902e",
+      "preview": "previews/bid-and-proposal/bid-manager-friday-tender-360.webp",
+      "previewSha256": "c55e70c887eaec6f2f82a0c215d008ce8a007b8602a2cacdcb7cb90f39b9d7d7",
+      "source": {
+        "name": "Elmo in Flames",
+        "urls": [
+          "https://i.imgflip.com/29s5ao.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L02",
+      "version": "v2-ff16d6e1",
+      "batch": 0,
+      "slug": "se-clamping-ae-sap",
+      "role": "presales",
+      "title": "Native SAP integration?",
+      "hook": "The mute button only works on my mic.",
+      "alt": "A woman labeled “Me, the SE” holds the mouth of a dog labeled “AE: Native SAP…”",
+      "tags": [
+        "SE",
+        "AE",
+        "live call",
+        "SAP",
+        "overpromising"
+      ],
+      "width": 1074,
+      "height": 1293,
+      "image": "memes/presales/se-clamping-ae-sap.png",
+      "imageSha256": "0196765787269a513736ba9b743c8095b9a8b4592ded758607381313d438a690",
+      "preview": "previews/presales/se-clamping-ae-sap-360.webp",
+      "previewSha256": "294873e5ad0cdf9c25ffcf5aee631db77baa07bd29f955868bbf517f74403947",
+      "source": {
+        "name": "Woman Holding Dog’s Mouth",
+        "urls": [
+          "https://api.memegen.link/images/mouth.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L03",
+      "version": "v2-0c59b601",
+      "batch": 0,
+      "slug": "small-custom-migration",
+      "role": "presales",
+      "title": "A 'small' custom migration",
+      "hook": "Somehow there are always two production databases.",
+      "alt": "A smiling AE says “Tiny migration.” A darkened SE asks “Which database?”",
+      "tags": [
+        "Solutions Engineer",
+        "migration",
+        "scoping",
+        "AE"
+      ],
+      "width": 1074,
+      "height": 591,
+      "image": "memes/presales/small-custom-migration.png",
+      "imageSha256": "77014cf5d334649567b222d81a3b75625192c7613eddb454f9eabcc079bd86f6",
+      "preview": "previews/presales/small-custom-migration-360.webp",
+      "previewSha256": "b1225d8a6262a28c467056c03a07e97088da81bb562045945fb8e92aa4ed241c",
+      "source": {
+        "name": "Mr. Incredible Uncanny 两格",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L04",
+      "version": "v2-8db8e7e6",
+      "batch": 0,
+      "slug": "office-empty-handoff",
+      "role": "pm",
+      "title": "The blank handover doc",
+      "hook": "At least I have edit access.",
+      "alt": "Two men shake hands. Sales says “Fully scoped.” A label points out a blank sheet as “The handoff.”",
+      "tags": [
+        "handoff",
+        "handover",
+        "Implementation Consultant",
+        "PM",
+        "delivery"
+      ],
+      "width": 1074,
+      "height": 1023,
+      "image": "memes/project-management/office-empty-handoff.png",
+      "imageSha256": "0ecf1e46f3f111cb1c8f69588cb7a4b0e00816b625fc77488254f55bf87fc931",
+      "preview": "previews/project-management/office-empty-handoff-360.webp",
+      "previewSha256": "773cac6526ec6dec6c9b32a014a6af074db54740f9d3092691d8862817eff308",
+      "source": {
+        "name": "The Office: Congratulations",
+        "urls": [
+          "https://i.imgflip.com/2ji8hx.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L05",
+      "version": "v2-ee9d3f53",
+      "batch": 0,
+      "slug": "mask-wojak-demo-crash",
+      "role": "presales",
+      "title": "Just our staging environment",
+      "hook": "That’s the first time all nine of them looked up.",
+      "alt": "A crying Wojak holds up a smiling mask. Left: “My screen: 500.” Right: “Me: That’s staging.”",
+      "tags": [
+        "live demo",
+        "staging",
+        "500 error",
+        "SE",
+        "Wojak"
+      ],
+      "width": 1074,
+      "height": 1047,
+      "image": "memes/presales/mask-wojak-demo-crash.png",
+      "imageSha256": "8e59162e8c8e913b12e1cd2e287be7eb69ac1c19d158c30316a2dd8b958bff7b",
+      "preview": "previews/presales/mask-wojak-demo-crash-360.webp",
+      "previewSha256": "f5628742e6f30fd02a7a5514dbf486bf8dfa362ab2f2f6501053e63f88f73b69",
+      "source": {
+        "name": "Wojak Mask",
+        "urls": [
+          "https://i.imgflip.com/2423p0.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L06",
+      "version": "v2-ed4e2d03",
+      "batch": 0,
+      "slug": "train-gantt-scope-creep",
+      "role": "pm",
+      "title": "Squeezing in Phase 2",
+      "hook": "Phase 2 is early. Go-live won’t be.",
+      "alt": "A school bus labeled “Go-live plan” is hit by a train as a client asks “Can we squeeze in Phase 2?”",
+      "tags": [
+        "Gantt chart",
+        "implementation plan",
+        "scope creep",
+        "PM",
+        "change request"
+      ],
+      "width": 1074,
+      "height": 1269,
+      "image": "memes/project-management/train-gantt-scope-creep.png",
+      "imageSha256": "250d1e8b09e658bbd4cc650dd352f5e6f92cf7fa1395c16630a6865f1c25d494",
+      "preview": "previews/project-management/train-gantt-scope-creep-360.webp",
+      "previewSha256": "c0071ee60b8834432e66c2fcb3a6672b9ca0510e76f7f6b77ca527c20d30cad7",
+      "source": {
+        "name": "Train Hits School Bus",
+        "urls": [
+          "https://i.imgflip.com/434i5j.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L07",
+      "version": "v2-25024dec",
+      "batch": 0,
+      "slug": "spiderman-brd-swimlane",
+      "role": "ba",
+      "title": "The 'final approved' spec",
+      "hook": "The field mapping spreadsheet has a third opinion.",
+      "alt": "Two Spider-Men point at each other. One is labeled “Final” BRD and the other “Final” swimlane.",
+      "tags": [
+        "BRD",
+        "swimlane diagram",
+        "requirements",
+        "BA",
+        "conflict"
+      ],
+      "width": 1074,
+      "height": 606,
+      "image": "memes/business-analyst/spiderman-brd-swimlane.png",
+      "imageSha256": "97f6fd48e508630b6eeeff4b5202caf8bd4ea3dfd3e21247ffa353a7ccfe3628",
+      "preview": "previews/business-analyst/spiderman-brd-swimlane-360.webp",
+      "previewSha256": "927f8c890fb7a1bd413a441b6188e218c4a35b00ae77e9452e0d6a207e16eaa0",
+      "source": {
+        "name": "Spider-Man Pointing",
+        "urls": [
+          "https://i.imgflip.com/1tkjq9.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L08",
+      "version": "v2-687f4ca7",
+      "batch": 0,
+      "slug": "spongebob-bid-nobid",
+      "role": "bid",
+      "title": "Good logo exposure",
+      "hook": "Can we pay the proposal team in logo exposure?",
+      "alt": "SpongeBob reads a sheet marked “No-bid,” then burns it under the words “Think of the logo.”",
+      "tags": [
+        "Bid/No-Bid",
+        "RFP",
+        "qualification",
+        "Sales VP"
+      ],
+      "width": 1074,
+      "height": 1302,
+      "image": "memes/bid-and-proposal/spongebob-bid-nobid.png",
+      "imageSha256": "fd3e2738e81dafe2c06a4cbb1155eb6adc3ea6ee7bcfe3941bf9a52bf6ead056",
+      "preview": "previews/bid-and-proposal/spongebob-bid-nobid-360.webp",
+      "previewSha256": "f3926b55ec1e788127e29e20d4bb1a7186984180db389a6c42f2c61aa9122971",
+      "source": {
+        "name": "SpongeBob Burning Paper",
+        "urls": [
+          "https://i.imgflip.com/2bc2vf.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L09",
+      "version": "v2-3835a009",
+      "batch": 0,
+      "slug": "sa-hand-on-shoulder-poc",
+      "role": "presales",
+      "title": "The 2-week custom POC",
+      "hook": "Which two weeks did you have in mind?",
+      "alt": "A grinning architect puts a hand on a colleague’s shoulder after hearing “Custom POC. Two weeks.”",
+      "tags": [
+        "Solutions Architect",
+        "POC",
+        "scope",
+        "presales"
+      ],
+      "width": 1074,
+      "height": 795,
+      "image": "memes/presales/sa-hand-on-shoulder-poc.png",
+      "imageSha256": "a3abcf18e89171c65756665521d7e663c55aa0bb3b0735c4a7a0dddc194fe9bb",
+      "preview": "previews/presales/sa-hand-on-shoulder-poc-360.webp",
+      "previewSha256": "8ae782fb0e56b8a5ac81af3534de2bbf67599aa14768a2aabffb0312f47cacf8",
+      "source": {
+        "name": "Hand on Shoulder",
+        "urls": [
+          "https://i.imgflip.com/8cfr8i.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L10",
+      "version": "v2-e1eb4e0a",
+      "batch": 0,
+      "slug": "drowning-chatgpt-slack",
+      "role": "bid",
+      "title": "Just use ChatGPT",
+      "hook": "Question 351. Who’s signing off on the first 350?",
+      "alt": "A hand rises out of the water below “350-question security review.” Someone high-fives it and says “Just use ChatGPT.”",
+      "tags": [
+        "security questionnaire",
+        "SOC 2",
+        "ChatGPT",
+        "RFP"
+      ],
+      "width": 1074,
+      "height": 957,
+      "image": "memes/bid-and-proposal/drowning-chatgpt-slack.png",
+      "imageSha256": "1862e89206f23e8299c176d7af7fe6c39aaa394c5c2856f6f024404e2471a7d5",
+      "preview": "previews/bid-and-proposal/drowning-chatgpt-slack-360.webp",
+      "previewSha256": "cbacd38789bf31ec2d8e764d66d03a657ec27b4f45db04d9a02aef2a25ecdcac",
+      "source": {
+        "name": "Drowning High Five",
+        "urls": [
+          "https://api.memegen.link/images/drowning.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L11",
+      "version": "v2-9adc1aa8",
+      "batch": 0,
+      "slug": "late-to-discovery-fire",
+      "role": "presales",
+      "title": "Two minutes late to discovery",
+      "hook": "“Glad you could join us. Can you take it from here?”",
+      "alt": "A man arrives with pizzas two minutes late to discovery and finds a fire, labeled “AE sharing the wrong sandbox.”",
+      "tags": [
+        "discovery",
+        "sandbox",
+        "AE",
+        "SE",
+        "demo"
+      ],
+      "width": 1074,
+      "height": 1221,
+      "image": "memes/presales/late-to-discovery-fire.png",
+      "imageSha256": "7c741e1b8adecec607f10e9525836eccef9646dce8d75d4424b8dbd38b7cfae2",
+      "preview": "previews/presales/late-to-discovery-fire-360.webp",
+      "previewSha256": "4ff4b591707f6ee4e14d883118d42cb8e211edc00873a41e65e7141936b2bbb9",
+      "source": {
+        "name": "Community: Pizza Fire",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L12",
+      "version": "v2-8e1ab78b",
+      "batch": 0,
+      "slug": "bus-se-vs-ae-closed-won",
+      "role": "presales",
+      "title": "Teamwork makes the dream work",
+      "hook": "I got a thumbs-up on the spreadsheet.",
+      "alt": "A glum bus passenger is labeled “SE: 200 RFP rows.” A cheerful passenger says “AE: Teamwork!”",
+      "tags": [
+        "SE",
+        "AE",
+        "POC",
+        "RFP",
+        "closed-won"
+      ],
+      "width": 1074,
+      "height": 909,
+      "image": "memes/presales/bus-se-vs-ae-closed-won.png",
+      "imageSha256": "65f44511f03cd9cfd478b937f3bbc1db3e5250db854db036d8fb39ffc8024bb2",
+      "preview": "previews/presales/bus-se-vs-ae-closed-won-360.webp",
+      "previewSha256": "bb72c82ecb8b14fee7c121c20c97f43b6bc691b36c87c164151abf3531c7c8e1",
+      "source": {
+        "name": "Two Guys on a Bus",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L13",
+      "version": "v2-1599bda8",
+      "batch": 0,
+      "slug": "clown-ba-requirements",
+      "role": "ba",
+      "title": "Four stages of skipping RTM",
+      "hook": "The kickoff invite is still called “Quick sync.”",
+      "alt": "A man applies clown makeup in four stages: “Quick discovery,” “Same workflow,” “Skip the RTM,” and “Failed UAT.”",
+      "tags": [
+        "requirements gathering",
+        "traceability matrix",
+        "RTM",
+        "UAT",
+        "BA"
+      ],
+      "width": 1074,
+      "height": 1143,
+      "image": "memes/business-analyst/clown-ba-requirements.png",
+      "imageSha256": "e23342c0e2034e6f8685577b6bfcc2e5677358afb4baf6c4b54dd8790e05553e",
+      "preview": "previews/business-analyst/clown-ba-requirements-360.webp",
+      "previewSha256": "e64a7ee97b80b74e6e8ccb559639268361f5a1d0557ce918513246d864c94af1",
+      "source": {
+        "name": "Clown Applying Makeup",
+        "urls": [
+          "https://i.imgflip.com/38el31.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L14",
+      "version": "v2-15d70269",
+      "batch": 0,
+      "slug": "honest-boq-disaster",
+      "role": "presales",
+      "title": "Honest BOQ vs 48-hour discount",
+      "hook": "Apparently the discount applies to engineering hours too.",
+      "alt": "A burning house is labeled “48-hour discount.” The smirking girl beside it is labeled “My actual BOQ.”",
+      "tags": [
+        "BOQ",
+        "effort estimation",
+        "proposal",
+        "pricing",
+        "presales"
+      ],
+      "width": 1074,
+      "height": 807,
+      "image": "memes/presales/honest-boq-disaster.png",
+      "imageSha256": "01c969fef3ebc31f483a1dbe90694d40ffc06c1e7a453d672c9cd3f1cb75b1fd",
+      "preview": "previews/presales/honest-boq-disaster-360.webp",
+      "previewSha256": "36d4294d0db06c8f208216e982c2332f48838a3e0eec183aafe5ca116a709368",
+      "source": {
+        "name": "Disaster Girl",
+        "urls": [
+          "https://i.imgflip.com/23ls.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L15",
+      "version": "v2-cbf2a961",
+      "batch": 0,
+      "slug": "withered-wojak-scope-creep",
+      "role": "pm",
+      "title": "Monday vs Thursday PM",
+      "hook": "Can we bill for the fifth favor?",
+      "alt": "A smiling Wojak reads “Monday: SOW signed.” A worn-out Wojak reads “Thursday: Four tiny favors.”",
+      "tags": [
+        "PM",
+        "SOW",
+        "scope creep",
+        "change request",
+        "Wojak"
+      ],
+      "width": 1074,
+      "height": 1074,
+      "image": "memes/project-management/withered-wojak-scope-creep.png",
+      "imageSha256": "88dd6cacda04e4d0cba07d0f2fe80e73c1851a2b4586397d28f69151e3b3e188",
+      "preview": "previews/project-management/withered-wojak-scope-creep-360.webp",
+      "previewSha256": "452496b7d899b3600ef4fc2a985550baad19b7370c7a84121ad6f2a51a4d7322",
+      "source": {
+        "name": "Happy Wojak vs Depressed Wojak",
+        "urls": [
+          "https://i.imgflip.com/5l1ue4.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L16",
+      "version": "v2-b64c5225",
+      "batch": 0,
+      "slug": "elmo-feature-dump",
+      "role": "presales",
+      "title": "Skipping technical discovery",
+      "hook": "By Q&A, it was just us.",
+      "alt": "Elmo ignores fruit labeled “15 min of discovery” and dives into a pile labeled “60 min of features.”",
+      "tags": [
+        "discovery",
+        "feature dump",
+        "demo",
+        "AE",
+        "qualification"
+      ],
+      "width": 1074,
+      "height": 1035,
+      "image": "memes/presales/elmo-feature-dump.png",
+      "imageSha256": "b1f717136b18da707defbc229f3382a7e431c4b54d20c6ac10dd1778d0378cee",
+      "preview": "previews/presales/elmo-feature-dump-360.webp",
+      "previewSha256": "ef3aa323b114ecb0380dc87ef0c190c4e80742b289e0d83ada6f099611978950",
+      "source": {
+        "name": "Elmo 两格选项图",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L17",
+      "version": "v2-72531cfb",
+      "batch": 0,
+      "slug": "proposal-writer-cvs",
+      "role": "bid",
+      "title": "12 minutes before portal close",
+      "hook": "All six are ready. All six are called CV.pdf.",
+      "alt": "Ben Affleck looks exhausted beneath “Portal closes in 12 min.” and “Did we attach the signed CVs?”",
+      "tags": [
+        "proposal writer",
+        "RFP",
+        "key personnel CVs",
+        "submission",
+        "portal"
+      ],
+      "width": 1074,
+      "height": 1437,
+      "image": "memes/bid-and-proposal/proposal-writer-cvs.png",
+      "imageSha256": "6b65c18079eaf5e5ee9366fd4a6189f2e41b10e3650e3aaadac5346174f6d049",
+      "preview": "previews/bid-and-proposal/proposal-writer-cvs-360.webp",
+      "previewSha256": "2779a7320c5e9536a014e969ca7ecd6fd15a29279d15265e613700fcfd56d6df",
+      "source": {
+        "name": "Ben Affleck Smoking",
+        "urls": [
+          "https://i.imgflip.com/2qx7sw.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L18",
+      "version": "v2-e9382103",
+      "batch": 0,
+      "slug": "google-shred-rfp-ai",
+      "role": "bid",
+      "title": "37 minutes later",
+      "hook": "The good news is we now have a roadmap.",
+      "alt": "At 10:05 AM someone searches “AI for RFPs.” At 10:42 AM they search “Retract 4 invented features.”",
+      "tags": [
+        "RFP",
+        "shredding",
+        "compliance matrix",
+        "hallucinations",
+        "ChatGPT"
+      ],
+      "width": 1074,
+      "height": 642,
+      "image": "memes/bid-and-proposal/google-shred-rfp-ai.png",
+      "imageSha256": "af81241880499e859635a7b2877f6a2c8302cf447ea6976296593d4d9c994eff",
+      "preview": "previews/bid-and-proposal/google-shred-rfp-ai-360.webp",
+      "previewSha256": "e1904fba57f3220e989305705324ff868547bd287cddf2ed2b36eed38a1fafe6",
+      "source": {
+        "name": "Noumi editorial redraw (archive record)",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L19",
+      "version": "v2-6f323b82",
+      "batch": 0,
+      "slug": "hannibal-ba-uat",
+      "role": "ba",
+      "title": "Who ruined UAT?",
+      "hook": "Discovery starts again at UAT.",
+      "alt": "In two studio shots a stakeholder says “Skip requirements,” then turns to the audience and asks “Why didn’t the BA catch this?”",
+      "tags": [
+        "Business Analyst",
+        "BA",
+        "requirements",
+        "UAT",
+        "BRD",
+        "stakeholders"
+      ],
+      "width": 1074,
+      "height": 1209,
+      "image": "memes/business-analyst/hannibal-ba-uat.png",
+      "imageSha256": "79ff065b2859fa1246230f3809618d15ebee5e5710f755d57129c864c3a5a85e",
+      "preview": "previews/business-analyst/hannibal-ba-uat-360.webp",
+      "previewSha256": "757e84aef68fc478ea5b4fd386210ce24c23ed7ceeef23c3a01dffa72c9b288e",
+      "source": {
+        "name": "Who Killed Hannibal?",
+        "urls": [
+          "https://i.imgflip.com/28s2gu.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L20",
+      "version": "v2-34ad738b",
+      "batch": 0,
+      "slug": "stale-compliance-stare",
+      "role": "bid",
+      "title": "The 2021 compliance answer",
+      "hook": "We decommissioned that server three years ago.",
+      "alt": "The words “2026 RFP. 2021 answer.” sit in the sky above a soldier staring ahead.",
+      "tags": [
+        "SME",
+        "RFP",
+        "compliance matrix",
+        "stale docs"
+      ],
+      "width": 1074,
+      "height": 1386,
+      "image": "memes/bid-and-proposal/stale-compliance-stare.png",
+      "imageSha256": "8b83a99b35b6f2081b68185c16e2c3db6a16b272e3d129eeddeaec0f54ec3de0",
+      "preview": "previews/bid-and-proposal/stale-compliance-stare-360.webp",
+      "previewSha256": "57bfbcc4af784e565a0d87f38e994e1791f38414c1d3ee0710913c648f5d9108",
+      "source": {
+        "name": "Thousand-Yard Stare",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L21",
+      "version": "v2-98255264",
+      "batch": 0,
+      "slug": "soyjak-chad-requirements",
+      "role": "ba",
+      "title": "Make it seamless like Uber",
+      "hook": "That one question took 45 minutes.",
+      "alt": "A yelling character says “Make it like Uber!” A calm character asks “What happens on Cancel?”",
+      "tags": [
+        "Business Analyst",
+        "acceptance criteria",
+        "requirements",
+        "edge cases",
+        "Wojak"
+      ],
+      "width": 1074,
+      "height": 762,
+      "image": "memes/business-analyst/soyjak-chad-requirements.png",
+      "imageSha256": "3a1e431c410ca57801bf01c21e8651591ecee497c177a7da9e881f362479c0a7",
+      "preview": "previews/business-analyst/soyjak-chad-requirements-360.webp",
+      "previewSha256": "035a1b05f6ddcee382c394820f1e09438e9d6b1b9ce918ba85d33eca6851889e",
+      "source": {
+        "name": "Soyboy vs Yes Chad",
+        "urls": [
+          "https://i.imgflip.com/3umnr3.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L22",
+      "version": "v2-99920a43",
+      "batch": 0,
+      "slug": "scooby-tiny-tweak",
+      "role": "ba",
+      "title": "Just a tiny tweak",
+      "hook": "Do we tell them about the broken APIs before or after lunch?",
+      "alt": "Fred lifts a disguise labeled “Tiny rule change” to reveal “DB migration. 3 broken APIs.”",
+      "tags": [
+        "business rules",
+        "change impact analysis",
+        "BA",
+        "systems analyst"
+      ],
+      "width": 1074,
+      "height": 1434,
+      "image": "memes/business-analyst/scooby-tiny-tweak.png",
+      "imageSha256": "c9c89ae9a9cc13341c72074eec7686ad9b4c7770efd669046b74fb27d9f7f95d",
+      "preview": "previews/business-analyst/scooby-tiny-tweak-360.webp",
+      "previewSha256": "ca0aecf7420a67e0e4586555c0ac47f22205c27231364570e1cb665aec44357a",
+      "source": {
+        "name": "Scooby-Doo Mask Reveal",
+        "urls": [
+          "https://i.imgflip.com/2eeunw.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L23",
+      "version": "v2-609295d7",
+      "batch": 0,
+      "slug": "grave-rigged-tender",
+      "role": "bid",
+      "title": "The rigged incumbent tender",
+      "hook": "Question 147 asks if we’re the incumbent.",
+      "alt": "A man flashes a peace sign beside a grave marked “80 hours on the bid.” The caption reads “We picked the incumbent.”",
+      "tags": [
+        "bid team",
+        "tender",
+        "RFP",
+        "incumbent"
+      ],
+      "width": 1074,
+      "height": 930,
+      "image": "memes/bid-and-proposal/grave-rigged-tender.png",
+      "imageSha256": "b3d33e525c8570554a659892f688a3de40777c782165069d7e3987e70a59ac72",
+      "preview": "previews/bid-and-proposal/grave-rigged-tender-360.webp",
+      "previewSha256": "39533454e56a360b107ad4191ddf15ab1881b1ecf335509c998c7fb8e28fdb7f",
+      "source": {
+        "name": "Grant Gustin Next to Grave",
+        "urls": [
+          "https://api.memegen.link/images/grave.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L24",
+      "version": "v2-212a5e72",
+      "batch": 0,
+      "slug": "calendar-presales-thursday",
+      "role": "cross-role",
+      "title": "Average Thursday calendar",
+      "hook": "I’ve put lunch on the roadmap.",
+      "alt": "On the Thursday calendar, “One quick scope question” is booked over Lunch at noon.",
+      "tags": [
+        "calendar",
+        "presales",
+        "delivery",
+        "SOC 2",
+        "RFP",
+        "discovery"
+      ],
+      "width": 1074,
+      "height": 720,
+      "image": "memes/cross-role/calendar-presales-thursday.png",
+      "imageSha256": "f4cba244d849c49ba8c7fa53de423f643bd676a18ce3ff6d2353178aedebfb28",
+      "preview": "previews/cross-role/calendar-presales-thursday-360.webp",
+      "previewSha256": "ec402973a01737a72be8ace308a128077975247a008cf2c0c23261727899f2c3",
+      "source": {
+        "name": "Noumi editorial redraw (archive record)",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "L25",
+      "version": "v2-cafd0377",
+      "batch": 0,
+      "slug": "bell-curve-ai-sources",
+      "role": "cross-role",
+      "title": "The AI trust bell curve",
+      "hook": "Just take me to the page where it says that.",
+      "alt": "At both edges of the bell curve characters say “Show the source.” The character at the peak says “12-agent RAG!”",
+      "tags": [
+        "AI",
+        "citations",
+        "traceability",
+        "RAG",
+        "trust"
+      ],
+      "width": 1074,
+      "height": 795,
+      "image": "memes/cross-role/bell-curve-ai-sources.png",
+      "imageSha256": "634f6f0f361cbcb37d92e9ac0ff209d874e15458e5d565cd3784c9f2a602840d",
+      "preview": "previews/cross-role/bell-curve-ai-sources-360.webp",
+      "previewSha256": "20154214620b63c9385525c75c2fc1091f30d5074753a7ad43627cda598c84a2",
+      "source": {
+        "name": "IQ Bell Curve",
+        "urls": [
+          "https://i.imgflip.com/8tw3vb.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M001",
+      "slug": "closet-site-survey",
+      "batch": 1,
+      "role": "presales",
+      "title": "Network site survey",
+      "hook": "Sales promised redundant racks. Facilities sent us the key to the janitor’s closet.",
+      "alt": "Two racks fit on the floor plan. An engineer opens the real server room and finds a mop and bucket.",
+      "tags": [
+        "site survey",
+        "rack space"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-dc8ef6d1824f",
+      "image": "memes/presales/closet-site-survey.png",
+      "imageSha256": "dc8ef6d1824fd22028ee1dabbb222f33e0b868a9b45bd6531a895e315d87960e",
+      "preview": "previews/presales/closet-site-survey-360.webp",
+      "previewSha256": "fc448871c88d33260c56d444f8a3cf0439f4038288be08b5d386b7baf32454a1",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M004",
+      "slug": "one-architect-three-bids",
+      "batch": 1,
+      "role": "bid",
+      "title": "Key personnel availability",
+      "hook": "Good news, we won all three bids. Bad news, there’s only one Bob.",
+      "alt": "Three bidders pull on the same architect’s badge. Each proposal lists that person at 100% FTE.",
+      "tags": [
+        "key personnel",
+        "staffing",
+        "capacity"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-ff12478aff73",
+      "image": "memes/bid-and-proposal/one-architect-three-bids.png",
+      "imageSha256": "ff12478aff733c96701b2df4e17453f870c6e5dfd584678de9ce3b8cd6539b50",
+      "preview": "previews/bid-and-proposal/one-architect-three-bids-360.webp",
+      "previewSha256": "6990e17004e493069750db7e7423e1f5ddf71d4f2677138246e5f832b4637a30",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M006",
+      "slug": "approval-swimlanes",
+      "batch": 1,
+      "role": "ba",
+      "title": "Who owns approval?",
+      "hook": "Twelve swimlanes mapped and every department suddenly forgets how to click approve.",
+      "alt": "Finance and Ops clasp hands in agreement. Neither will sign off.",
+      "tags": [
+        "approval",
+        "operations",
+        "process mapping",
+        "Epic Handshake"
+      ],
+      "width": 1080,
+      "height": 775,
+      "version": "v3-4e80ed579ac4",
+      "image": "memes/business-analyst/approval-swimlanes.png",
+      "imageSha256": "4e80ed579ac4773a85cf8be24e3336d6a1cc07492d9a447d97e2a716325b1009",
+      "preview": "previews/business-analyst/approval-swimlanes-360.webp",
+      "previewSha256": "0748cae485ac7b05d7073337b4fdca0c1c16bb3481b99c5788c591ff1d80f5e3",
+      "source": {
+        "name": "Epic Handshake",
+        "urls": [
+          "https://www.deviantart.com/miloslavvonranda/art/EPIC-handshake-by-Dillon-and-Dutch-325709082",
+          "https://api.memegen.link/images/handshake.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M008",
+      "slug": "contract-wave",
+      "batch": 1,
+      "role": "pm",
+      "title": "When optional work becomes mandatory",
+      "hook": "Same go-live date, double the story points, and zero budget for overtime.",
+      "alt": "A wrestler labeled “Our original estimate” has no idea “Optional now mandatory” is standing behind him.",
+      "tags": [
+        "scope creep",
+        "change request",
+        "AJ Styles & Undertaker"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-5059af55bc20",
+      "image": "memes/project-management/contract-wave.png",
+      "imageSha256": "5059af55bc2078fbf0469f7a7e498e88655f5632c84e14a7ac0630a3558a95a5",
+      "preview": "previews/project-management/contract-wave-360.webp",
+      "previewSha256": "bad9a27bfcafabe120a88073cecc5a06e7a0b894b958770f1bd6adc611e18469",
+      "source": {
+        "name": "AJ Styles & Undertaker",
+        "urls": [
+          "https://knowyourmeme.com/memes/undertaker-standing-behind-aj-styles",
+          "https://api.memegen.link/images/undertaker.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M010",
+      "slug": "meeting-search",
+      "batch": 1,
+      "role": "cross-role",
+      "title": "Search the meeting minutes",
+      "hook": "Ninety minutes of notes and the only action item is another meeting.",
+      "alt": "Searching for “final decision” finds one match. It’s me asking “What’s the final decision?”",
+      "tags": [
+        "meeting notes",
+        "minutes",
+        "search"
+      ],
+      "width": 1080,
+      "height": 620,
+      "version": "v3-384a111114e0",
+      "image": "memes/cross-role/meeting-search.png",
+      "imageSha256": "384a111114e04e37ceb9a4f59a9bcde137f2fcb726eaad31ccb457214e9ef7f3",
+      "preview": "previews/cross-role/meeting-search-360.webp",
+      "previewSha256": "d9a5c9d05162fcf9e1cc663011df5c7233fdf3ce3ff4b11fc99f53d581827fa6",
+      "source": {
+        "name": "Noumi editorial illustration (archive record)",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M002",
+      "slug": "purchase-order-cat",
+      "batch": 1,
+      "role": "presales",
+      "title": "What procurement ordered",
+      "hook": "Procurement trimmed twelve line items and called it a cost optimization.",
+      "alt": "The bill of materials shows 12 servers. A cat peers into a box containing the one patch cord on the purchase order.",
+      "tags": [
+        "BOM",
+        "PO",
+        "procurement"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-f541693bca03",
+      "image": "memes/presales/purchase-order-cat.png",
+      "imageSha256": "f541693bca03dc9f95837c8cba867046c3848c0a4759afc6fca033f03281b86e",
+      "preview": "previews/presales/purchase-order-cat-360.webp",
+      "previewSha256": "f89f90aa9970809d2f05d524858da18e1e5bf08b67ce355f001ff51a3d9c5191",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M005",
+      "slug": "hospital-references",
+      "batch": 1,
+      "role": "bid",
+      "title": "Three healthcare references",
+      "hook": "The RFP asked for three matching references so we got creative with definitions.",
+      "alt": "A salesman offers a hospital, a clinic demo and a doghouse as three healthcare references.",
+      "tags": [
+        "past performance",
+        "qualifications"
+      ],
+      "width": 1080,
+      "height": 720,
+      "version": "v3-6938b79afad2",
+      "image": "memes/bid-and-proposal/hospital-references.png",
+      "imageSha256": "6938b79afad26a8bdc2028ea63fb51b0e100c39357e0a3b4261f1be7b23f1c59",
+      "preview": "previews/bid-and-proposal/hospital-references-360.webp",
+      "previewSha256": "f5e43d78112b568499ccd9f4185745cab994608b6a088a7a464154f53f52d5a4",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M007",
+      "slug": "feature-training",
+      "batch": 1,
+      "role": "ba",
+      "title": "Gap analysis workaround",
+      "hook": "Product closed the gap ticket and scheduled a mandatory two-hour refresher instead.",
+      "alt": "A worker’s wheelbarrow is missing a wheel. A smiling colleague hands over the user guide and calls it a training issue.",
+      "tags": [
+        "gap analysis",
+        "feature"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-4b7fdb351597",
+      "image": "memes/business-analyst/feature-training.png",
+      "imageSha256": "4b7fdb351597f54108dde1b7e85139c44e4717601836b8fa7a3ae7573ef0afa2",
+      "preview": "previews/business-analyst/feature-training-360.webp",
+      "previewSha256": "062fbfded41a11790ea3edad87b78ca826b17958183b2ad1edfa79306a27402e",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M009",
+      "slug": "missing-signature",
+      "batch": 1,
+      "role": "pm",
+      "title": "Approval responsibilities",
+      "hook": "Fourteen people hit Reply All. Every single one said “Great work.”",
+      "alt": "Three orangutans look at one another. Fourteen people are copied on the email. Who’s signing?",
+      "tags": [
+        "signoff",
+        "approval",
+        "CC",
+        "where monkey"
+      ],
+      "width": 1080,
+      "height": 611,
+      "version": "v3-005361885fdf",
+      "image": "memes/project-management/missing-signature.png",
+      "imageSha256": "005361885fdf65bbaf9abffc6fed880a2f4bfe076e55fd5218ba30f132bee9a8",
+      "preview": "previews/project-management/missing-signature-360.webp",
+      "previewSha256": "80bd06dd6f740d06c1624f5d39fd7d20440103567f53a35910da5ffc8455f611",
+      "source": {
+        "name": "where monkey",
+        "urls": [
+          "https://imgflip.com/memetemplate/316466202",
+          "https://i.imgflip.com/58eyvu.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M023",
+      "slug": "warranty-clock-handover",
+      "batch": 1,
+      "role": "cross-role",
+      "title": "When the hardware warranty starts early",
+      "hook": "The warranty expires before the electrician finishes pulling conduit.",
+      "alt": "A 12-month hardware warranty sits on a bench waiting for the site to be ready. It’s now a skeleton.",
+      "tags": [
+        "handover",
+        "site readiness",
+        "Waiting Skeleton"
+      ],
+      "width": 1080,
+      "height": 1461,
+      "version": "v3-b45cad4ccb69",
+      "image": "memes/cross-role/warranty-clock-handover.png",
+      "imageSha256": "b45cad4ccb69e010c787f28af88633c82058f3bad0d0e1db459923e7bd427580",
+      "preview": "previews/cross-role/warranty-clock-handover-360.webp",
+      "previewSha256": "fd3a6efc848c3e3c2938b50eebc8c68619d5b3fbfe0f3d2abb31d1f7efb49a63",
+      "source": {
+        "name": "Waiting Skeleton",
+        "urls": [
+          "https://imgflip.com/memetemplate/4087833",
+          "https://i.imgflip.com/2fm6x.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M003",
+      "slug": "thicker-integration",
+      "batch": 1,
+      "role": "presales",
+      "title": "The integration arrow on the whiteboard",
+      "hook": "The red marker ran out before anyone mentioned authentication or payload limits.",
+      "alt": "A man draws an enormous red integration arrow between two servers. The details can wait until phase two.",
+      "tags": [
+        "architecture diagram",
+        "phase 2"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-7d4bc74fe73f",
+      "image": "memes/presales/thicker-integration.png",
+      "imageSha256": "7d4bc74fe73f1f2e0d5691421cb29a272bebd818a4d143b60c1763568801719c",
+      "preview": "previews/presales/thicker-integration-360.webp",
+      "previewSha256": "a460c3853a47088f3a4b5872706efb25205ca05ed59ca0f8f59b36431fffec04",
+      "source": {
+        "name": "OpenAI ImageGen",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M014",
+      "slug": "bid-addendum-three",
+      "batch": 1,
+      "role": "bid",
+      "title": "Forty bound copies and a missing page",
+      "hook": "The courier is already in the lobby and the spiral binder is still warm.",
+      "alt": "An aide whispers that all 40 copies are bound and page two is missing.",
+      "tags": [
+        "tender submission",
+        "printing",
+        "George Bush Second Plane"
+      ],
+      "width": 1080,
+      "height": 648,
+      "version": "v3-56f44acbed7f",
+      "image": "memes/bid-and-proposal/bid-addendum-three.png",
+      "imageSha256": "56f44acbed7feddce557c42fd129301f81fa969a10faf6b1262cd0f3e3f42ee7",
+      "preview": "previews/bid-and-proposal/bid-addendum-three-360.webp",
+      "previewSha256": "bb76deb5c723220121ed8402b2e55cf15835558f87a3bbcf52bd0c78bca74934",
+      "source": {
+        "name": "George Bush Second Plane",
+        "urls": [
+          "https://knowyourmeme.com/memes/george-bush-learning-about-911",
+          "https://api.memegen.link/images/second.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M018",
+      "slug": "workshop-empty-chair",
+      "batch": 1,
+      "role": "ba",
+      "title": "The empty chair at requirements discovery",
+      "hook": "Guess who is about to blow up sign-off next Tuesday.",
+      "alt": "Two colleagues celebrate using the default. The chair reserved for the person who owns the fee rule is empty.",
+      "tags": [
+        "stakeholder",
+        "workshop",
+        "requirements"
+      ],
+      "width": 1120,
+      "height": 790,
+      "version": "v3-d4e86e9bd5cb",
+      "image": "memes/business-analyst/workshop-empty-chair.png",
+      "imageSha256": "d4e86e9bd5cbf82a7aacd26bed6f609a8889f88e87a61ce7df6111b7ee3ab8c3",
+      "preview": "previews/business-analyst/workshop-empty-chair-360.webp",
+      "previewSha256": "17eb94e00c52f424c6b1539977848da4baf06e083a41015e20d47e13ffdde339",
+      "source": {
+        "name": "Noumi original vector scene (archive record)",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M021",
+      "slug": "rollback-switch-missing",
+      "batch": 1,
+      "role": "pm",
+      "title": "The rollback switch in rehearsal",
+      "hook": "Cutover got a physical breaker. Rollback got slide 14.",
+      "alt": "A man proudly presents the rollback switch on an empty pedestal, then remembers there isn’t one.",
+      "tags": [
+        "cutover",
+        "rehearsal",
+        "This Is Where I'd Put My Trophy If I Had One"
+      ],
+      "width": 1080,
+      "height": 1505,
+      "version": "v3-4c64e0165980",
+      "image": "memes/project-management/rollback-switch-missing.png",
+      "imageSha256": "4c64e0165980f74144a0d57676127cb6e1bb3b4e4ccfa884dc1c124789dfce7a",
+      "preview": "previews/project-management/rollback-switch-missing-360.webp",
+      "previewSha256": "9fa0fef9f2b6b21978f558dcfbbc525bbd9317e0e3b23558795756a52d8a2e26",
+      "source": {
+        "name": "This Is Where I'd Put My Trophy If I Had One",
+        "urls": [
+          "https://knowyourmeme.com/memes/this-is-where-id-put-my-trophy-if-i-had-one",
+          "https://api.memegen.link/images/trophy.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M011",
+      "slug": "vlan-sticky-note",
+      "batch": 1,
+      "role": "presales",
+      "title": "The air gap on the architecture slide",
+      "hook": "Two isolated diagrams in Visio, one bright yellow patch cable in the rack.",
+      "alt": "An astronaut discovers the air-gapped switches are bridged. The other astronaut says they always have been.",
+      "tags": [
+        "network",
+        "air gap",
+        "architecture",
+        "Always Has Been"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-15a001ccfcea",
+      "image": "memes/presales/vlan-sticky-note.png",
+      "imageSha256": "15a001ccfcea6b02644a14b5c6c3ec3ec51a26d9dd772e8cb7652dae4435ff4b",
+      "preview": "previews/presales/vlan-sticky-note-360.webp",
+      "previewSha256": "a9c41fd84e52a04312854ffe19e29c165a294cc831caee03fbdd5eaae4ca6aeb",
+      "source": {
+        "name": "Always Has Been",
+        "urls": [
+          "https://imgflip.com/memetemplate/252600902",
+          "https://i.imgflip.com/46e43q.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M015",
+      "slug": "portal-packet-toaster",
+      "batch": 1,
+      "role": "bid",
+      "title": "The 300 dpi scan under 1 MB",
+      "hook": "Nothing beats compressing a 40-page scan into a blurry postage stamp before the deadline.",
+      "alt": "A sweating bidder has two buttons to choose from at 4:58 PM. Scan at 300 DPI or stay under the portal’s 1 MB limit.",
+      "tags": [
+        "file size",
+        "upload deadline",
+        "Two Buttons"
+      ],
+      "width": 1080,
+      "height": 1635,
+      "version": "v3-bad475b8efd0",
+      "image": "memes/bid-and-proposal/portal-packet-toaster.png",
+      "imageSha256": "bad475b8efd0ec2fba7753386cd3f81e51a4f2d4ef5046bc2fa2424994bd1a89",
+      "preview": "previews/bid-and-proposal/portal-packet-toaster-360.webp",
+      "previewSha256": "f9c55730017e6e742d3768cfc115ab5336a11fb7aefa9f3b51bcd6ae69b06eb2",
+      "source": {
+        "name": "Two Buttons",
+        "urls": [
+          "https://imgflip.com/memetemplate/87743020",
+          "https://i.imgflip.com/1g8my4.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M019",
+      "slug": "zero-gram-barcode",
+      "batch": 1,
+      "role": "ba",
+      "title": "The zero-gram shipment",
+      "hook": "Nobody wrote a test case for an empty box.",
+      "alt": "Pikachu looks shocked when a reading of zero grams freezes the workflow.",
+      "tags": [
+        "scale",
+        "edge case",
+        "0 g",
+        "Surprised Pikachu"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-fc2176dae53e",
+      "image": "memes/business-analyst/zero-gram-barcode.png",
+      "imageSha256": "fc2176dae53e52ffc14985cedacf6d0c59dc905b6215cd56d18558303307dfd0",
+      "preview": "previews/business-analyst/zero-gram-barcode-360.webp",
+      "previewSha256": "83271700c116c9b96767a6b52154b1ae2507354fd4aa7b54af5dfd67fd018d07",
+      "source": {
+        "name": "Surprised Pikachu",
+        "urls": [
+          "https://imgflip.com/memetemplate/155067746",
+          "https://i.imgflip.com/2kbn1e.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M022",
+      "slug": "every-milestone-red",
+      "batch": 1,
+      "role": "pm",
+      "title": "Everything is priority one",
+      "hook": "When everything is critical, standup becomes spin the bottle.",
+      "alt": "Buzz gestures at red status everywhere while Woody looks terrified.",
+      "tags": [
+        "milestone",
+        "project status",
+        "RAG",
+        "X, X Everywhere"
+      ],
+      "width": 1080,
+      "height": 822,
+      "version": "v3-7acb0a6a21d5",
+      "image": "memes/project-management/every-milestone-red.png",
+      "imageSha256": "7acb0a6a21d5f6b95b693e19d38fb6f8e0a58cd75d607c94bfa57d62a343cf8e",
+      "preview": "previews/project-management/every-milestone-red-360.webp",
+      "previewSha256": "5eb4e821382bc6ba88ba239729ce35bd6bb1373c9a9e36dcdd383049f7567421",
+      "source": {
+        "name": "X, X Everywhere",
+        "urls": [
+          "https://imgflip.com/memetemplate/X-Everywhere",
+          "https://api.memegen.link/images/buzz.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M012",
+      "slug": "estimate-license-seats",
+      "batch": 1,
+      "role": "presales",
+      "title": "The license seat estimate",
+      "hook": "Five concurrent seats worked great until Monday shift change locked out the floor.",
+      "alt": "Five licenses get all the attention in the pool. At shift change, 240 other workers are at the bottom.",
+      "tags": [
+        "seats",
+        "licensing",
+        "Mother Ignoring Kid Drowning In A Pool"
+      ],
+      "width": 1080,
+      "height": 1426,
+      "version": "v3-fc8f8248d2e0",
+      "image": "memes/presales/estimate-license-seats.png",
+      "imageSha256": "fc8f8248d2e0a9f7375fec5c04192c049935c71c0f2a390550ac9dbe9e73e29f",
+      "preview": "previews/presales/estimate-license-seats-360.webp",
+      "previewSha256": "30a8e32dade787b2edf1917b2b2ebaca2443c385e773831eeeac09fa4dc1e085",
+      "source": {
+        "name": "Mother Ignoring Kid Drowning In A Pool",
+        "urls": [
+          "https://imgflip.com/memetemplate/252758727",
+          "https://i.imgflip.com/46hhvr.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M016",
+      "slug": "maintenance-sla-asterisk",
+      "batch": 1,
+      "role": "bid",
+      "title": "The Sunday maintenance call",
+      "hook": "Read footnote four in 6-point gray font before calling the emergency hotline.",
+      "alt": "A manager with a coffee mug explains that the four-hour SLA for Sunday’s outage resumes Monday at nine.",
+      "tags": [
+        "service level agreement",
+        "support",
+        "That Would Be Great"
+      ],
+      "width": 1080,
+      "height": 904,
+      "version": "v3-5e1cec3eec5b",
+      "image": "memes/bid-and-proposal/maintenance-sla-asterisk.png",
+      "imageSha256": "5e1cec3eec5bc425f5abf1721182fd68a8a59128117aef883b143c282daadcfb",
+      "preview": "previews/bid-and-proposal/maintenance-sla-asterisk-360.webp",
+      "previewSha256": "95707954a6bbcabf7688bc67e3762eafe6cfd5d4b371d3757c76309483e5b57f",
+      "source": {
+        "name": "That Would Be Great",
+        "urls": [
+          "https://knowyourmeme.com/memes/that-would-be-great",
+          "https://api.memegen.link/images/officespace.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M020",
+      "slug": "permissions-loop",
+      "batch": 1,
+      "role": "ba",
+      "title": "Approving my own access request",
+      "hook": "Zero escalation path, 100% SLA compliance.",
+      "alt": "A man gives himself a medal for approving the access request he submitted.",
+      "tags": [
+        "permissions",
+        "segregation of duties",
+        "Obama Awards Obama a Medal"
+      ],
+      "width": 1080,
+      "height": 668,
+      "version": "v3-d2409b9fb88b",
+      "image": "memes/business-analyst/permissions-loop.png",
+      "imageSha256": "d2409b9fb88bfc041d87eed069fb06bf24771664f640d249f1e327f5dd676802",
+      "preview": "previews/business-analyst/permissions-loop-360.webp",
+      "previewSha256": "0f33486e46bb4106d16d6fef1371d4a2f7ff0e47d75254020a3f7837d382fa0e",
+      "source": {
+        "name": "Obama Awards Obama a Medal",
+        "urls": [
+          "https://knowyourmeme.com/memes/obama-awards-obama-a-medal",
+          "https://api.memegen.link/images/medal.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M013",
+      "slug": "weighbridge-api",
+      "batch": 1,
+      "role": "presales",
+      "title": "The truck scale integration estimate",
+      "hook": "The manual’s scanned sideways. The baud rate’s handwritten in the margin.",
+      "alt": "A 16-hour estimate for a truck scale. Her smile fades as she asks if it has a REST API or runs on RS-232.",
+      "tags": [
+        "integration",
+        "weighbridge",
+        "serial",
+        "Anakin Padme 4 Panel"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-5bcd2569f3a0",
+      "image": "memes/presales/weighbridge-api.png",
+      "imageSha256": "5bcd2569f3a0ed92e084496d45dfa74d07e3f5eb94f324d8d23bc9ffcc9b1268",
+      "preview": "previews/presales/weighbridge-api-360.webp",
+      "previewSha256": "9f1245cbcc647c97a9f9aae630646a266d416b5219846aced21a8df8b41a7a33",
+      "source": {
+        "name": "Anakin Padme 4 Panel",
+        "urls": [
+          "https://imgflip.com/memetemplate/322841258",
+          "https://i.imgflip.com/5c7lwq.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M017",
+      "slug": "crane-hire-exclusion",
+      "batch": 1,
+      "role": "bid",
+      "title": "Crane hire in the tender scope",
+      "hook": "Found the hoisting line in the BOQ ten minutes before portal lock.",
+      "alt": "Wide-eyed regret on the face of the bidder who cut the crane from the estimate.",
+      "tags": [
+        "tender exclusions",
+        "scope",
+        "I Should Not Have Said That"
+      ],
+      "width": 1080,
+      "height": 804,
+      "version": "v3-81b1a02478c1",
+      "image": "memes/bid-and-proposal/crane-hire-exclusion.png",
+      "imageSha256": "81b1a02478c1152e7cb455c1271705b84854db58648d91b23f443d2f7afd544c",
+      "preview": "previews/bid-and-proposal/crane-hire-exclusion-360.webp",
+      "previewSha256": "e72d1f9a8a42c2def9c4633f4f3abdc4f7104d4fc60a46edc89417d745285fde",
+      "source": {
+        "name": "I Should Not Have Said That",
+        "urls": [
+          "https://www.youtube.com/watch?v=498HkRM77gg",
+          "https://api.memegen.link/images/hagrid.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M024",
+      "slug": "freight-currency-estimate",
+      "batch": 1,
+      "role": "presales",
+      "title": "The freight math crossed the border",
+      "hook": "The margin looked great until Finance checked the currency.",
+      "alt": "Pam compares CAD 4,800 in freight with USD 4,800 on the quote and declares them identical.",
+      "tags": [
+        "currency",
+        "FX",
+        "estimate",
+        "They're The Same Picture"
+      ],
+      "width": 1080,
+      "height": 1208,
+      "version": "v3-fbf52d85192a",
+      "image": "memes/presales/freight-currency-estimate.png",
+      "imageSha256": "fbf52d85192a48ff7d9895560a9d17368ed36182015f925a01d923ef86e37979",
+      "preview": "previews/presales/freight-currency-estimate-360.webp",
+      "previewSha256": "48d023f869161074904f7c72780b3c54101ab5db54adb5fbdfe5dab4796801fd",
+      "source": {
+        "name": "They're The Same Picture",
+        "urls": [
+          "https://imgflip.com/memetemplate/180190441",
+          "https://i.imgflip.com/2za3u1.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M025",
+      "slug": "sso-lost-visitor-claim",
+      "batch": 1,
+      "role": "presales",
+      "title": "SSO worked. Access denied.",
+      "hook": "Welcome in. You have permission to stare at the wall.",
+      "alt": "A user walks through the SSO door and finds every menu padlocked with a 403 error.",
+      "tags": [
+        "access denied",
+        "roles",
+        "single sign-on"
+      ],
+      "width": 1120,
+      "height": 790,
+      "version": "v3-da8215a606d1",
+      "image": "memes/presales/sso-lost-visitor-claim.png",
+      "imageSha256": "da8215a606d1e6ee79cf4edd7a9b87d69470938972a92ca4f647f3c29557c4c3",
+      "preview": "previews/presales/sso-lost-visitor-claim-360.webp",
+      "previewSha256": "bdb8243ef11169c88005df5d42026fd4b456f4ecefaf2fcc1a980288e8a08d43",
+      "source": {
+        "name": "Noumi original vector scene (archive record)",
+        "urls": [],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M026",
+      "slug": "fit-before-deal",
+      "batch": 2,
+      "role": "presales",
+      "title": "The rack fits through the door but not around the corner",
+      "hook": "The site survey had 24 wide-angle photos and zero measurements.",
+      "alt": "Michael Scott screams as the 42U rack clears the doorway but can’t make the turn in the hallway.",
+      "tags": [
+        "fit",
+        "site survey",
+        "measurements",
+        "Michael Scott No God No"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-d93530632f69",
+      "image": "memes/presales/fit-before-deal.png",
+      "imageSha256": "d93530632f697ea42043283866a0949bb50d0321aca33796ea8e05f8606c3c36",
+      "preview": "previews/presales/fit-before-deal-360.webp",
+      "previewSha256": "d89547e74f618e5e9cf5e39061afcbdc7ebca895f40d9ecf050928641e055bdd",
+      "source": {
+        "name": "Michael Scott No God No",
+        "urls": [
+          "https://www.youtube.com/watch?v=31g0YE61PLQ",
+          "https://api.memegen.link/images/michael-scott.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M033",
+      "slug": "sealed-box-label",
+      "batch": 2,
+      "role": "bid",
+      "title": "The shipping label is inside the box",
+      "hook": "FedEx is at the lobby desk with the scanner running.",
+      "alt": "A desperate man realizes the waybill is inside the sealed box.",
+      "tags": [
+        "shipping label",
+        "tender delivery",
+        "What's in the box!?"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-6dd6787f9999",
+      "image": "memes/bid-and-proposal/sealed-box-label.png",
+      "imageSha256": "6dd6787f99997af915f3e2a8078df2be1e30d8409f7c2f7bcd1a4713c38d8f1e",
+      "preview": "previews/bid-and-proposal/sealed-box-label-360.webp",
+      "previewSha256": "c04b276bdb2e2919cb051808e0497b131d2631b58a0c550ea9c37df747f78b68",
+      "source": {
+        "name": "What's in the box!?",
+        "urls": [
+          "https://screenrant.com/hilarious-se7en-memes/",
+          "https://api.memegen.link/images/box.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M040",
+      "slug": "brd-safe-button",
+      "batch": 2,
+      "role": "ba",
+      "title": "What does “must be secure” mean?",
+      "hook": "Sign-off is Friday and we still haven't picked an auth model.",
+      "alt": "Andy looks too nervous to ask what “must be secure” means in the BRD.",
+      "tags": [
+        "requirements",
+        "security",
+        "business requirements document",
+        "Afraid to Ask Andy"
+      ],
+      "width": 1080,
+      "height": 1061,
+      "version": "v3-62f453386eaa",
+      "image": "memes/business-analyst/brd-safe-button.png",
+      "imageSha256": "62f453386eaaa5dcf2a9e0409b7aefdebf768f50129fafa8862282572b8f4d38",
+      "preview": "previews/business-analyst/brd-safe-button-360.webp",
+      "previewSha256": "cff37ba549e1abcaa54ecadaa4072dd3e71522b7b3ff8509c8d6624e766c1bbf",
+      "source": {
+        "name": "Afraid to Ask Andy",
+        "urls": [
+          "https://knowyourmeme.com/memes/afraid-to-ask-andy",
+          "https://api.memegen.link/images/afraid.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M045",
+      "slug": "admin-glass-door",
+      "batch": 2,
+      "role": "pm",
+      "title": "The old vendor still has root",
+      "hook": "Their contract ended Friday and their support inbox just bounced.",
+      "alt": "A smiling driver asks about cutover and looks back in alarm when he learns the old vendor still has root access.",
+      "tags": [
+        "handover",
+        "admin",
+        "The Rock Driving"
+      ],
+      "width": 1080,
+      "height": 1331,
+      "version": "v3-80e068603456",
+      "image": "memes/project-management/admin-glass-door.png",
+      "imageSha256": "80e068603456ddab7f186367250da048fd36287e2b758c8d99ead14540e608bf",
+      "preview": "previews/project-management/admin-glass-door-360.webp",
+      "previewSha256": "30464f70e04ee32df6010f86076bb99b91df86821063a0fad2d8310ab64e0ce6",
+      "source": {
+        "name": "The Rock Driving",
+        "urls": [
+          "https://knowyourmeme.com/memes/the-rock-driving",
+          "https://api.memegen.link/images/rock.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M027",
+      "slug": "sso-three-owned",
+      "batch": 2,
+      "role": "presales",
+      "title": "The SSO blame game",
+      "hook": "Both sides sent green screenshots while login stayed dead.",
+      "alt": "The app vendor points at the client’s identity provider. The cat from client IT blames the token.",
+      "tags": [
+        "SSO",
+        "IdP",
+        "login",
+        "Woman Yelling at a Cat"
+      ],
+      "width": 1080,
+      "height": 697,
+      "version": "v3-830de0b679a8",
+      "image": "memes/presales/sso-three-owned.png",
+      "imageSha256": "830de0b679a80f2349667be99d9e350c3eed91198629f329fe1ffef2925f4d57",
+      "preview": "previews/presales/sso-three-owned-360.webp",
+      "previewSha256": "78bc3e37e7492e299bd5aa259b3c46cd49c12bbc72b75ad3cc2e4bb19f916038",
+      "source": {
+        "name": "Woman Yelling at a Cat",
+        "urls": [
+          "https://knowyourmeme.com/memes/woman-yelling-at-a-cat",
+          "https://api.memegen.link/images/woman-cat.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M034",
+      "slug": "portal-filename-spaces",
+      "batch": 2,
+      "role": "bid",
+      "title": "The RFP portal takes filenames personally",
+      "hook": "Underscores everywhere, and it still hates the ampersand in our company name.",
+      "alt": "A man forces a smile at his laptop. The portal rejects spaces in filenames and he has 47 files to rename at 4:58 PM.",
+      "tags": [
+        "RFP",
+        "deadline",
+        "upload",
+        "Hide the Pain Harold"
+      ],
+      "width": 1080,
+      "height": 720,
+      "version": "v3-c03e3129f1a2",
+      "image": "memes/bid-and-proposal/portal-filename-spaces.png",
+      "imageSha256": "c03e3129f1a295a8ef8546a17f98d3e1777c74d50b2a9f83cb4f1d32a6736ee2",
+      "preview": "previews/bid-and-proposal/portal-filename-spaces-360.webp",
+      "previewSha256": "84839f4aa8a12a3602aa5218a8901f5a4b253baa33ea5ca0e0fb3ad116e4aa79",
+      "source": {
+        "name": "Hide the Pain Harold",
+        "urls": [
+          "https://knowyourmeme.com/memes/hide-the-pain-harold",
+          "https://api.memegen.link/images/harold.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M041",
+      "slug": "sso-loop-with-role",
+      "batch": 2,
+      "role": "ba",
+      "title": "The SSO redirect room",
+      "hook": "QA marked login passed because the green checkmark flashed for 0.2 seconds.",
+      "alt": "Gru’s flowchart goes from login to role check and straight back to login. He turns to read it again.",
+      "tags": [
+        "SSO",
+        "authentication",
+        "redirect loop",
+        "Gru's Plan"
+      ],
+      "width": 1080,
+      "height": 693,
+      "version": "v3-02ec0a1dd5e6",
+      "image": "memes/business-analyst/sso-loop-with-role.png",
+      "imageSha256": "02ec0a1dd5e63075e168b955257597b9d1c16e85931b4fe3794ad3f9c5379c6c",
+      "preview": "previews/business-analyst/sso-loop-with-role-360.webp",
+      "previewSha256": "4dc909f9f82cf3de9659878bc82d27f1af18bbe86c3f658ae2ba86b7dccda9f4",
+      "source": {
+        "name": "Gru's Plan",
+        "urls": [
+          "https://knowyourmeme.com/memes/grus-plan",
+          "https://api.memegen.link/images/gru.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M046",
+      "slug": "install-lobby-decor",
+      "batch": 2,
+      "role": "pm",
+      "title": "Early installers, late badges",
+      "hook": "Five hours of lobby Wi-Fi and one lukewarm coffee before touching a server.",
+      "alt": "An installer watches through the blinds. The crew arrived at 7 AM and Facilities issues badges at noon.",
+      "tags": [
+        "deployment",
+        "site access",
+        "Squidward window"
+      ],
+      "width": 1080,
+      "height": 759,
+      "version": "v3-e0d5f4ae996a",
+      "image": "memes/project-management/install-lobby-decor.png",
+      "imageSha256": "e0d5f4ae996a72101309ca1235d78de67b7bc25716937ea3bd22a55220cc1a45",
+      "preview": "previews/project-management/install-lobby-decor-360.webp",
+      "previewSha256": "01f0ef6be6099e30d7e22ab7976cfa1cbf6d030ce4f1511e68155111af5a028b",
+      "source": {
+        "name": "Squidward window",
+        "urls": [
+          "https://imgflip.com/memetemplate/67452763",
+          "https://i.imgflip.com/145qvv.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M028",
+      "slug": "latency-stopwatch",
+      "batch": 2,
+      "role": "presales",
+      "title": "The demo latency is visible",
+      "hook": "Two minutes of small talk for one dashboard widget.",
+      "alt": "A stick figure pokes a live demo spinner and tries to fill the silence by asking about Q3.",
+      "tags": [
+        "latency",
+        "loading",
+        "C'mon, Do Something"
+      ],
+      "width": 1080,
+      "height": 1251,
+      "version": "v3-8c0b568044f6",
+      "image": "memes/presales/latency-stopwatch.png",
+      "imageSha256": "8c0b568044f60c405f01fa85a72a5822b0dec11466a41bca01dbba40a80b8a49",
+      "preview": "previews/presales/latency-stopwatch-360.webp",
+      "previewSha256": "7a1670953e6977cbe370038daf7c83f226d64f195523cf3dfef0b99c42ee166e",
+      "source": {
+        "name": "C'mon, Do Something",
+        "urls": [
+          "https://knowyourmeme.com/memes/cmon-do-something",
+          "https://api.memegen.link/images/cmon.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M035",
+      "slug": "scoring-bid-shift",
+      "batch": 2,
+      "role": "bid",
+      "title": "A week on the two-point answer",
+      "hook": "We did spend a week on that diagram.",
+      "alt": "The bid team turns to admire a two-point answer while the neglected 40-point section looks on in disbelief.",
+      "tags": [
+        "scoring",
+        "2-point",
+        "RFP",
+        "compliance matrix",
+        "Distracted Boyfriend"
+      ],
+      "width": 1080,
+      "height": 720,
+      "version": "v3-81ad71186d02",
+      "image": "memes/bid-and-proposal/scoring-bid-shift.png",
+      "imageSha256": "81ad71186d02c65d275ecd556043ac5c034d70de7ee0d6c148bc5541e808cc5e",
+      "preview": "previews/bid-and-proposal/scoring-bid-shift-360.webp",
+      "previewSha256": "fbd62a8cd8ac840ce756e452aaa00ca2b3c860abbde0bd07e345efb946fd8e6b",
+      "source": {
+        "name": "Distracted Boyfriend",
+        "urls": [
+          "https://imgflip.com/memetemplate/112126428",
+          "https://i.imgflip.com/1ur9b0.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M042",
+      "slug": "wet-barcode-camera",
+      "batch": 2,
+      "role": "ba",
+      "title": "The freezer hit 90°F and the dashboard stayed green",
+      "hook": "The sensor timed out last Tuesday. The dashboard helpfully defaulted NULL to 0°F.",
+      "alt": "The freezer is at 90°F. A dog labeled “Dashboard” sits in flames saying “This is fine.”",
+      "tags": [
+        "sensor",
+        "temperature monitoring",
+        "null",
+        "This Is Fine"
+      ],
+      "width": 1080,
+      "height": 526,
+      "version": "v3-b2f12670409a",
+      "image": "memes/business-analyst/wet-barcode-camera.png",
+      "imageSha256": "b2f12670409af52cfc7c5d09abeb71bb19a12a332d1fb4b40ee9474f3d491a15",
+      "preview": "previews/business-analyst/wet-barcode-camera-360.webp",
+      "previewSha256": "d4ef11b702c698e3ae0338a77be33f750ef650929c22e7bbad8f050010a3e311",
+      "source": {
+        "name": "This Is Fine",
+        "urls": [
+          "https://imgflip.com/memetemplate/55311130",
+          "https://i.imgflip.com/wxica.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M047",
+      "slug": "field-patch-outage",
+      "batch": 2,
+      "role": "pm",
+      "title": "Emergency fix pending approval",
+      "hook": "Production stayed down 90 hours, but at least the ticket was compliant.",
+      "alt": "A man waits alone for a Friday SEV-1 hotfix. The change board meets Tuesday and asks for one more sign-off.",
+      "tags": [
+        "CAB",
+        "change request",
+        "Sad Pablo Escobar"
+      ],
+      "width": 1080,
+      "height": 1065,
+      "version": "v3-cc55eb58abc1",
+      "image": "memes/project-management/field-patch-outage.png",
+      "imageSha256": "cc55eb58abc199100a1d3a340a84fbac467625bfbb170bcf0d2f6daa5fa61ff7",
+      "preview": "previews/project-management/field-patch-outage-360.webp",
+      "previewSha256": "214f426f7177942461d664ffc9a56cb63ea6ce533320446be90f3592268251df",
+      "source": {
+        "name": "Sad Pablo Escobar",
+        "urls": [
+          "https://knowyourmeme.com/memes/pablo-escobar-waiting",
+          "https://api.memegen.link/images/pablo.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M029",
+      "slug": "rack-cooling-field",
+      "batch": 2,
+      "role": "presales",
+      "title": "The rack needs its own weather",
+      "hook": "Adding an in-row cooler before that desk fan melts.",
+      "alt": "A fashion executive holds a poodle and declares the server rack “So hot right now.”",
+      "tags": [
+        "cooling",
+        "site visit",
+        "So Hot Right Now"
+      ],
+      "width": 1080,
+      "height": 867,
+      "version": "v3-efcdb0f9d119",
+      "image": "memes/presales/rack-cooling-field.png",
+      "imageSha256": "efcdb0f9d119c31c319cd2b068bbab0912f85d5ecfacc4252e305f9d7069f55e",
+      "preview": "previews/presales/rack-cooling-field-360.webp",
+      "previewSha256": "dac5c23d81bfd2e25f6c5bf73e8267fad8af86a50a29b9477854e12859e3cc8d",
+      "source": {
+        "name": "So Hot Right Now",
+        "urls": [
+          "https://www.youtube.com/watch?v=QizsJQNIKhc",
+          "https://api.memegen.link/images/sohot.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M036",
+      "slug": "signature-hash-old",
+      "batch": 2,
+      "role": "bid",
+      "title": "The signed copy was yesterday’s PDF",
+      "hook": "Legal stamped the wrong tab and the notary already left the building.",
+      "alt": "A man tries on his glasses. The signed and stamped pricing exhibit turns out to be draft v3 from last Tuesday.",
+      "tags": [
+        "version control",
+        "pricing schedule",
+        "Peter Parker's Glasses"
+      ],
+      "width": 1080,
+      "height": 820,
+      "version": "v3-633d7cc4c5d5",
+      "image": "memes/bid-and-proposal/signature-hash-old.png",
+      "imageSha256": "633d7cc4c5d5c9b08d5d907be080916d5d420e002d4b908234e7185f27d80924",
+      "preview": "previews/bid-and-proposal/signature-hash-old-360.webp",
+      "previewSha256": "5c81dfc32d4747e7b6289b8a0ae6c49ad3ddf4029716ab5aaab4b5cd8caffd3b",
+      "source": {
+        "name": "Peter Parker's Glasses",
+        "urls": [
+          "https://knowyourmeme.com/memes/peter-parkers-glasses",
+          "https://api.memegen.link/images/glasses.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M043",
+      "slug": "rtm-gold-silver",
+      "batch": 2,
+      "role": "ba",
+      "title": "The RTM omitted a requirement",
+      "hook": "All 99 rows are green because nobody numbered the original scope doc.",
+      "alt": "A man gestures wildly at a board of red string. The RTM shows 100% coverage, but REQ-014 is missing.",
+      "tags": [
+        "requirements traceability matrix",
+        "Charlie Conspiracy (Always Sunny in Philidelphia)"
+      ],
+      "width": 1080,
+      "height": 810,
+      "version": "v3-cd84c19cd37c",
+      "image": "memes/business-analyst/rtm-gold-silver.png",
+      "imageSha256": "cd84c19cd37c5adadcd094fb2a109fde4a9566450cf1844b9f7bd4b67d4e1278",
+      "preview": "previews/business-analyst/rtm-gold-silver-360.webp",
+      "previewSha256": "1b0ac95ca9c49dda46dd4605a8a92e95abd4c56c1a4f899fbb7107b6e2ca39d3",
+      "source": {
+        "name": "Charlie Conspiracy (Always Sunny in Philidelphia)",
+        "urls": [
+          "https://imgflip.com/memetemplate/92084495",
+          "https://i.imgflip.com/1itoun.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M048",
+      "slug": "muted-alert-node",
+      "batch": 2,
+      "role": "pm",
+      "title": "The node alert was left muted",
+      "hook": "Zero incidents reported for six hours because PagerDuty was still snoozed.",
+      "alt": "She thinks he’s relieved by a quiet launch. He’s lying awake wondering if he unmuted production alerts after QA.",
+      "tags": [
+        "monitoring",
+        "go-live",
+        "I Bet He's Thinking About Other Women"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-3eea246ded9d",
+      "image": "memes/project-management/muted-alert-node.png",
+      "imageSha256": "3eea246ded9d0eed108b8650ce992f42989d1da081f8ada86b184efb715f71de",
+      "preview": "previews/project-management/muted-alert-node-360.webp",
+      "previewSha256": "13ec3fa18a9c188397ce93504aba159a3322520337be80edbeaa0a3a4d1e50e5",
+      "source": {
+        "name": "I Bet He's Thinking About Other Women",
+        "urls": [
+          "https://imgflip.com/memetemplate/110163934",
+          "https://i.imgflip.com/1tl71a.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M030",
+      "slug": "fx-move-after-quote",
+      "batch": 2,
+      "role": "presales",
+      "title": "A 90-day quote and a one-day margin",
+      "hook": "The quote’s still valid. The margin expired on Wednesday.",
+      "alt": "A trader poses in front of a rising chart after using today’s exchange rate for a 90-day quote.",
+      "tags": [
+        "spot FX",
+        "pricing",
+        "margin",
+        "Stonks"
+      ],
+      "width": 1080,
+      "height": 759,
+      "version": "v3-5c5660df34e4",
+      "image": "memes/presales/fx-move-after-quote.png",
+      "imageSha256": "5c5660df34e4de76052ec369daad35c723493f1531c3c6d03783cf6835aedfd8",
+      "preview": "previews/presales/fx-move-after-quote-360.webp",
+      "previewSha256": "5af4067e193fb6e5e1d25ae499e06e80677527a2592a216d2ab8c5bf3ed1d219",
+      "source": {
+        "name": "Stonks",
+        "urls": [
+          "https://api.memegen.link/images/stonks.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M037",
+      "slug": "quotes-crossed-vendor",
+      "batch": 2,
+      "role": "bid",
+      "title": "Comparing live and expired supplier quotes",
+      "hook": "Congratulations to the vendor who won on three-year-old lumber quotes.",
+      "alt": "A man laughs into his drink as someone calls 2023 rates comparable to a current supplier quote.",
+      "tags": [
+        "vendor comparison",
+        "expired quote",
+        "Laughing Leo"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-e0abbcc795fe",
+      "image": "memes/bid-and-proposal/quotes-crossed-vendor.png",
+      "imageSha256": "e0abbcc795fea8200fafec9689fd1e318204de96eff675eba9a7addf699e0dd6",
+      "preview": "previews/bid-and-proposal/quotes-crossed-vendor-360.webp",
+      "previewSha256": "94661f3b77bddf0edf92bfa7f09caae74af1eeceba32fd8711a18d69d1981c28",
+      "source": {
+        "name": "Laughing Leo",
+        "urls": [
+          "https://knowyourmeme.com/memes/leonardo-dicaprio-laughing",
+          "https://api.memegen.link/images/laughing-leo.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M044",
+      "slug": "refund-edge-coin",
+      "batch": 2,
+      "role": "ba",
+      "title": "The first refund after UAT",
+      "hook": "Happy path was spotless, yet nobody wrote a test case for refunds.",
+      "alt": "A cartoon dog goes from a passing UAT result to a $412.80 discrepancy on the first refund.",
+      "tags": [
+        "acceptance criteria",
+        "checkout",
+        "No Take, Only Throw"
+      ],
+      "width": 1080,
+      "height": 606,
+      "version": "v3-b0d0d3bb7e75",
+      "image": "memes/business-analyst/refund-edge-coin.png",
+      "imageSha256": "b0d0d3bb7e75e3771e4b7a1afafb75e5157c97d9776d71e36b648c88b1d29a7c",
+      "preview": "previews/business-analyst/refund-edge-coin-360.webp",
+      "previewSha256": "fbc2136c50c37d45d58c22e73cde0a4f0830d6740e3b29d3deed52db5a5052a5",
+      "source": {
+        "name": "No Take, Only Throw",
+        "urls": [
+          "https://knowyourmeme.com/memes/no-take-only-throw",
+          "https://api.memegen.link/images/ntot.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M050",
+      "slug": "final-acceptance-admin",
+      "batch": 2,
+      "role": "pm",
+      "title": "The blocker nobody wants to call a blocker",
+      "hook": "Nobody can configure the system, yet the go-live cake is already ordered.",
+      "alt": "A man would rather draw 25 cards than admit an admin lockout blocks the release.",
+      "tags": [
+        "go-live",
+        "defect",
+        "acceptance",
+        "UNO Draw 25 Cards"
+      ],
+      "width": 1080,
+      "height": 1068,
+      "version": "v3-455507163ec6",
+      "image": "memes/project-management/final-acceptance-admin.png",
+      "imageSha256": "455507163ec6aa3a1350d33921988c30146e9b20b2a5d8464eabe2caf7ef2edb",
+      "preview": "previews/project-management/final-acceptance-admin-360.webp",
+      "previewSha256": "3c935c52ed5ddb2a74f485b99ee4bdf933779b12dfe56031647796bba1168d71",
+      "source": {
+        "name": "UNO Draw 25 Cards",
+        "urls": [
+          "https://imgflip.com/memetemplate/217743513",
+          "https://i.imgflip.com/3lmzyx.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M031",
+      "slug": "prototype-foundry",
+      "batch": 2,
+      "role": "presales",
+      "title": "The prototype leaves the lab",
+      "hook": "IP rating was vibes only until it met CNC dust.",
+      "alt": "A muscular dog represents the lab demo. One speck of shop dust later, the dog is tiny and miserable.",
+      "tags": [
+        "prototype",
+        "field test",
+        "Buff Doge vs. Cheems"
+      ],
+      "width": 1080,
+      "height": 830,
+      "version": "v3-115e2b6bbc57",
+      "image": "memes/presales/prototype-foundry.png",
+      "imageSha256": "115e2b6bbc575cad2f676b3ec37a930473e5749772c3191ac3959bcd9f454b77",
+      "preview": "previews/presales/prototype-foundry-360.webp",
+      "previewSha256": "96d825d1e474d23ab7a9290bb5edab155ba308f18590fe73afc3adf57ce20502",
+      "source": {
+        "name": "Buff Doge vs. Cheems",
+        "urls": [
+          "https://imgflip.com/memetemplate/247375501",
+          "https://i.imgflip.com/43a45p.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M038",
+      "slug": "addenda-clause-hidden",
+      "batch": 2,
+      "role": "bid",
+      "title": "Who uploaded the bid bond?",
+      "hook": "Suddenly everyone's mic is muted on the war room bridge.",
+      "alt": "Two minutes left to submit. A monkey puppet looks away when someone asks who uploaded the bid bond.",
+      "tags": [
+        "tender deadline",
+        "portal",
+        "Monkey Puppet"
+      ],
+      "width": 1080,
+      "height": 899,
+      "version": "v3-2d36cee941b7",
+      "image": "memes/bid-and-proposal/addenda-clause-hidden.png",
+      "imageSha256": "2d36cee941b7771bf43f208a158b7879ba26bac674d7c5bb5f7780eddb79d918",
+      "preview": "previews/bid-and-proposal/addenda-clause-hidden-360.webp",
+      "previewSha256": "0b4951dca01ab033672ecf758f9f6d6562adcc8b327400f7b5d026643c1c47bd",
+      "source": {
+        "name": "Monkey Puppet",
+        "urls": [
+          "https://imgflip.com/memetemplate/148909805",
+          "https://i.imgflip.com/2gnnjh.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M049",
+      "slug": "ready-call-evidence",
+      "batch": 2,
+      "role": "ba",
+      "title": "The missing UAT recording",
+      "hook": "“I clicked around and it looked fine” won’t survive the audit.",
+      "alt": "A blue face with a raised eyebrow peers down at the viewer and asks for the missing UAT evidence.",
+      "tags": [
+        "user acceptance testing",
+        "signoff",
+        "Megamind peeking"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-9041603e106f",
+      "image": "memes/business-analyst/ready-call-evidence.png",
+      "imageSha256": "9041603e106fc5a25357f70948763e05efd8697066c837313eb95b12ad964442",
+      "preview": "previews/business-analyst/ready-call-evidence-360.webp",
+      "previewSha256": "ec26b12080a5d72c6c3af791c31fbab27be604d7074889576a3c7d7ea81be2e3",
+      "source": {
+        "name": "Megamind peeking",
+        "urls": [
+          "https://imgflip.com/memetemplate/370867422",
+          "https://i.imgflip.com/64sz4u.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M032",
+      "slug": "gloves-touchscreen",
+      "batch": 2,
+      "role": "presales",
+      "title": "Six-millimeter buttons and work gloves",
+      "hook": "Nobody tested the HMI wearing winter work gloves.",
+      "alt": "A man squints at a miniature model and asks if the 6 mm buttons are for ants.",
+      "tags": [
+        "usability",
+        "gloves",
+        "touchscreen",
+        "What is this, a Center for Ants?!"
+      ],
+      "width": 1080,
+      "height": 667,
+      "version": "v3-cb7ab488a4bf",
+      "image": "memes/presales/gloves-touchscreen.png",
+      "imageSha256": "cb7ab488a4bf8ba30b29b94c681bab9915727cecb325a58ecd85e15261e8cff4",
+      "preview": "previews/presales/gloves-touchscreen-360.webp",
+      "previewSha256": "0c95484e3ce5d7223db342b927078e686bb27c4f7d5c88906661f00d458b8936",
+      "source": {
+        "name": "What is this, a Center for Ants?!",
+        "urls": [
+          "https://knowyourmeme.com/memes/what-is-this-a-center-for-ants",
+          "https://api.memegen.link/images/center.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M039",
+      "slug": "duplex-bid-cutoff",
+      "batch": 2,
+      "role": "bid",
+      "title": "The printer ate the signature page",
+      "hook": "Nobody can tell it's a screenshot once we scan it crooked.",
+      "alt": "The printer jams on the wet-ink signature page. Kermit’s hooded double suggests pasting a JPEG of the CEO’s signature.",
+      "tags": [
+        "submission",
+        "printing",
+        "Evil Kermit"
+      ],
+      "width": 1080,
+      "height": 502,
+      "version": "v3-ff8fae391ed2",
+      "image": "memes/bid-and-proposal/duplex-bid-cutoff.png",
+      "imageSha256": "ff8fae391ed2c02a13f30ee3f5028997fb78af87001a4e857084b900bdebeaaf",
+      "preview": "previews/bid-and-proposal/duplex-bid-cutoff-360.webp",
+      "previewSha256": "a92c4b11f15c9b326e49d75276392a1ac5bac0e2e6ce58247fa74ed0b408a35d",
+      "source": {
+        "name": "Evil Kermit",
+        "urls": [
+          "https://knowyourmeme.com/memes/evil-kermit",
+          "https://api.memegen.link/images/evil-kermit.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M051",
+      "slug": "estimate-wheels-unit",
+      "batch": 3,
+      "role": "presales",
+      "title": "Pricing by the axle",
+      "hook": "Finance thinks we found a bulk discount. We just forgot trucks have two sides.",
+      "alt": "Equations fill the screen as a woman works out why treating an axle as one wheel put the quote 50% under cost.",
+      "tags": [
+        "units",
+        "pricing",
+        "estimation",
+        "Confused Math Lady"
+      ],
+      "width": 1080,
+      "height": 706,
+      "version": "v3-cd06c9640b52",
+      "image": "memes/presales/estimate-wheels-unit.png",
+      "imageSha256": "cd06c9640b5266036b87e0ffc77ea00693b63da433da9dc768fde64d15893f31",
+      "preview": "previews/presales/estimate-wheels-unit-360.webp",
+      "previewSha256": "44efbe1616ed9ae4d2fe6e42d71c31aad4207fb8723bf7991081086e39241384",
+      "source": {
+        "name": "Confused Math Lady",
+        "urls": [
+          "https://knowyourmeme.com/memes/confused-math-lady",
+          "https://api.memegen.link/images/math-lady.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M059",
+      "slug": "proof-page-source",
+      "batch": 3,
+      "role": "bid",
+      "title": "The best evidence is in the appendix",
+      "hook": "We technically answered the requirement if they survive the scavenger hunt.",
+      "alt": "Gandalf squints harder and harder as he searches Attachment 14 for proof without an index.",
+      "tags": [
+        "appendix",
+        "compliance",
+        "evidence",
+        "Confused Gandalf"
+      ],
+      "width": 1080,
+      "height": 1311,
+      "version": "v3-41719b2cbfdd",
+      "image": "memes/bid-and-proposal/proof-page-source.png",
+      "imageSha256": "41719b2cbfdd3e1cbe5efcecf057e8732a3ee24d7be469554895b207baa20ca1",
+      "preview": "previews/bid-and-proposal/proof-page-source-360.webp",
+      "previewSha256": "9b9dee0eda993d9ab1e85567b1005f3e5280c3562dc92bab9552097a6203ad6c",
+      "source": {
+        "name": "Confused Gandalf",
+        "urls": [
+          "https://knowyourmeme.com/memes/confused-gandalf",
+          "https://api.memegen.link/images/gandalf.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M065",
+      "slug": "exceptions-after-midnight",
+      "batch": 3,
+      "role": "ba",
+      "title": "The cutoff only worked before midnight",
+      "hook": "The warehouse runs on local time. The ERP runs on UTC. Happy New Year.",
+      "alt": "The BA tips a tiny domino labeled “No midnight cutoff rule.” The biggest domino reopens Q4.",
+      "tags": [
+        "business rules",
+        "quarter close",
+        "Domino Effect"
+      ],
+      "width": 1080,
+      "height": 745,
+      "version": "v3-1834b056f370",
+      "image": "memes/business-analyst/exceptions-after-midnight.png",
+      "imageSha256": "1834b056f370f20e30f2411d17175a20cf742585d678ef040c672e98cca8ad96",
+      "preview": "previews/business-analyst/exceptions-after-midnight-360.webp",
+      "previewSha256": "3ad6937469ce48a097c898a593ea752f0a9fba0ca1fc2dadb7bee26390349a24",
+      "source": {
+        "name": "Domino Effect",
+        "urls": [
+          "https://imgflip.com/memetemplate/162372564",
+          "https://i.imgflip.com/2oo7h0.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M070",
+      "slug": "escalation-person-on-leave",
+      "batch": 3,
+      "role": "pm",
+      "title": "Escalating to someone out of office",
+      "hook": "Auto-reply says reach out to me for urgent issues. No backup listed.",
+      "alt": "A project manager slams the go-live escalation button. The only contact is out of office.",
+      "tags": [
+        "support",
+        "OOO",
+        "Blank Nut Button"
+      ],
+      "width": 1080,
+      "height": 803,
+      "version": "v3-db5280e36a79",
+      "image": "memes/project-management/escalation-person-on-leave.png",
+      "imageSha256": "db5280e36a79363cbebca15d27b64c4137fe868c66cfeae6533273b9c416a4b8",
+      "preview": "previews/project-management/escalation-person-on-leave-360.webp",
+      "previewSha256": "397f13111006f63895fa637236501ce360e9800cbf2ab951a920abde4a7e458c",
+      "source": {
+        "name": "Blank Nut Button",
+        "urls": [
+          "https://imgflip.com/memetemplate/119139145",
+          "https://i.imgflip.com/1yxkcp.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M055",
+      "slug": "weekend-coverage-contract",
+      "batch": 3,
+      "role": "cross-role",
+      "title": "Weekend coverage in the SOW",
+      "hook": "Guess who's getting paged on Sunday with zero comp time.",
+      "alt": "A scowling cat sums up the support agreement. Coverage is 24/7, Monday to Friday.",
+      "tags": [
+        "SOW",
+        "staffing",
+        "weekend",
+        "Grumpy Cat"
+      ],
+      "width": 1080,
+      "height": 1332,
+      "version": "v3-3570ea99eb1c",
+      "image": "memes/cross-role/weekend-coverage-contract.png",
+      "imageSha256": "3570ea99eb1c4ed186db467b0c789624f28acf2c14a9995944657548421b04da",
+      "preview": "previews/cross-role/weekend-coverage-contract-360.webp",
+      "previewSha256": "8007b39bc7a0d1a7fc0f5d0c6d7d538fa1c4106ee49aba0a26370327b6420829",
+      "source": {
+        "name": "Grumpy Cat",
+        "urls": [
+          "https://imgflip.com/memegenerator/Grumpy-Cat",
+          "https://api.memegen.link/images/grumpycat.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M052",
+      "slug": "firmware-model-refusal",
+      "batch": 3,
+      "role": "presales",
+      "title": "A drop-in replacement, four millimeters off",
+      "hook": "Sales said drop-in replacement. The drill bit says otherwise.",
+      "alt": "A man hammers pegs into the beach. The replacement looks identical until the mounting holes miss by 4 mm.",
+      "tags": [
+        "OEM",
+        "hardware",
+        "compatibility",
+        "Guy Hammering Nails Into Sand"
+      ],
+      "width": 1080,
+      "height": 1058,
+      "version": "v3-6725f8514395",
+      "image": "memes/presales/firmware-model-refusal.png",
+      "imageSha256": "6725f8514395d9ca906a442edc078ba4a83ee3fc338a5d9a6130473b4584a87c",
+      "preview": "previews/presales/firmware-model-refusal-360.webp",
+      "previewSha256": "23a70d380f92c9f1f8afaf4e4e31537296bc0053dfd6a2274040b2fd1e036ebe",
+      "source": {
+        "name": "Guy Hammering Nails Into Sand",
+        "urls": [
+          "https://www.meme-arsenal.com/en/create/template/11689406",
+          "https://api.memegen.link/images/nails.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M060",
+      "slug": "sme-pages-proposal",
+      "batch": 3,
+      "role": "bid",
+      "title": "The SME answered a yes or no question",
+      "hook": "Still waiting on whether we actually comply with clause 4.2.",
+      "alt": "Drake rejects a yes or no answer and enthusiastically approves pasting all nine chapters.",
+      "tags": [
+        "SME",
+        "technical proposal",
+        "questionnaire",
+        "Drakeposting"
+      ],
+      "width": 1080,
+      "height": 1691,
+      "version": "v3-fa6255bc8de7",
+      "image": "memes/bid-and-proposal/sme-pages-proposal.png",
+      "imageSha256": "fa6255bc8de7202abe1b1828ef893ad8e2936149ce8d967a270e9a1a4280065b",
+      "preview": "previews/bid-and-proposal/sme-pages-proposal-360.webp",
+      "previewSha256": "48ab6d690df12dcef1715a228418d1884ea723c8a76c89508f039883db8c0be0",
+      "source": {
+        "name": "Drakeposting",
+        "urls": [
+          "https://knowyourmeme.com/memes/drakeposting",
+          "https://api.memegen.link/images/drake.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M066",
+      "slug": "same-term-two-teams",
+      "batch": 3,
+      "role": "ba",
+      "title": "Finance closed it. Where’s the truck?",
+      "hook": "Revenue recognized three days before the pallet even hit the dock.",
+      "alt": "A confused man wants to know where the truck is if Finance closed the shipment on Tuesday.",
+      "tags": [
+        "delivery status",
+        "requirements",
+        "You Guys are Getting Paid"
+      ],
+      "width": 1080,
+      "height": 744,
+      "version": "v3-89d3abf9aa1e",
+      "image": "memes/business-analyst/same-term-two-teams.png",
+      "imageSha256": "89d3abf9aa1e2c4be941b40c5b43acae0851edf2f78ead9adfd7a2d721973cc9",
+      "preview": "previews/business-analyst/same-term-two-teams-360.webp",
+      "previewSha256": "d6b7b753f1357137276a3e0a87be84037269736723fc4ad8a448b18ce48abb78",
+      "source": {
+        "name": "You Guys are Getting Paid",
+        "urls": [
+          "https://imgflip.com/memetemplate/177682295",
+          "https://i.imgflip.com/2xscjb.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M071",
+      "slug": "avalanche-cutover-window",
+      "batch": 3,
+      "role": "pm",
+      "title": "Go-live is waiting on Legal",
+      "hook": "Legal opened the redline for the first time Friday afternoon.",
+      "alt": "The delivery team reaches for a Friday 6 PM go-live balloon as Legal pulls them back.",
+      "tags": [
+        "cutover",
+        "delay",
+        "Running Away Balloon"
+      ],
+      "width": 1080,
+      "height": 1449,
+      "version": "v3-072a71187989",
+      "image": "memes/project-management/avalanche-cutover-window.png",
+      "imageSha256": "072a71187989f9af953f62f54a77fef1bfa8135c2479c5214dd98dc1b8247deb",
+      "preview": "previews/project-management/avalanche-cutover-window-360.webp",
+      "previewSha256": "de49a348eb5d282b651e413124e0f4bf8f382de453ca5b90ab5ccda0820b665e",
+      "source": {
+        "name": "Running Away Balloon",
+        "urls": [
+          "https://knowyourmeme.com/memes/running-away-balloon",
+          "https://api.memegen.link/images/balloon.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M074",
+      "slug": "morning-meeting-three-zones",
+      "batch": 3,
+      "role": "cross-role",
+      "title": "When the whole department joins kickoff",
+      "hook": "Forty-two attendees joined to watch three people argue about one Jira ticket.",
+      "alt": "A host throws her arms wide and invites the whole department to a five-person kickoff.",
+      "tags": [
+        "meeting",
+        "invitation",
+        "Oprah You Get a Car"
+      ],
+      "width": 1080,
+      "height": 810,
+      "version": "v3-ef153db09e93",
+      "image": "memes/cross-role/morning-meeting-three-zones.png",
+      "imageSha256": "ef153db09e93dd4a8a3ccf4ff9c06539ae774ecf225dfd28d1eba14222dbd19c",
+      "preview": "previews/cross-role/morning-meeting-three-zones-360.webp",
+      "previewSha256": "c36ccbe37d473f87a5e0a33c6fe0d942c809ddf41a6579e11a1a3b47a3a3d4cf",
+      "source": {
+        "name": "Oprah You Get a Car",
+        "urls": [
+          "https://knowyourmeme.com/memes/oprahs-you-get-a-car",
+          "https://api.memegen.link/images/oprah.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M053",
+      "slug": "two-links-one-trench",
+      "batch": 3,
+      "role": "presales",
+      "title": "The redundant paths share one trench",
+      "hook": "Two routes in Visio. One backhoe in real life.",
+      "alt": "Two fierce dragon heads represent the primary and backup paths. The third, goofy head is the trench they share.",
+      "tags": [
+        "redundancy",
+        "network diagram",
+        "Three-headed Dragon"
+      ],
+      "width": 1080,
+      "height": 864,
+      "version": "v3-b089ad741f6c",
+      "image": "memes/presales/two-links-one-trench.png",
+      "imageSha256": "b089ad741f6c7f0c84b48cb083d9851106e44e7ebe48ac16c0b5f315f1af1a3a",
+      "preview": "previews/presales/two-links-one-trench-360.webp",
+      "previewSha256": "e953021b145a2d2c8ecc0f73dab1e19be2454482e1bd44f341f45556bb76bcd9",
+      "source": {
+        "name": "Three-headed Dragon",
+        "urls": [
+          "https://imgflip.com/memetemplate/187102311",
+          "https://i.imgflip.com/33e92f.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M061",
+      "slug": "tender-margin-per-unit",
+      "batch": 3,
+      "role": "bid",
+      "title": "A fixed-price bid or a price per device?",
+      "hook": "Nothing beats winning a fixed-price bid because of a dropdown error.",
+      "alt": "A bidder panics at coming in 40% below the next bid, relaxes at the prospect of winning, then spots “per device.”",
+      "tags": [
+        "unit price",
+        "licenses",
+        "cost",
+        "Panik Kalm Panik"
+      ],
+      "width": 1080,
+      "height": 1511,
+      "version": "v3-0e5b7b75894e",
+      "image": "memes/bid-and-proposal/tender-margin-per-unit.png",
+      "imageSha256": "0e5b7b75894e5775cef21b7e5c1f47b4dd9b4158faa65646377121dd376f912b",
+      "preview": "previews/bid-and-proposal/tender-margin-per-unit-360.webp",
+      "previewSha256": "afbebb607e13d1020410672f212d22ba46b7250608154eb37570d886ab20c349",
+      "source": {
+        "name": "Panik Kalm Panik",
+        "urls": [
+          "https://knowyourmeme.com/memes/panik-kalm",
+          "https://api.memegen.link/images/panik-kalm-panik.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M067",
+      "slug": "half-pallet-return",
+      "batch": 3,
+      "role": "ba",
+      "title": "One return cancels the whole order",
+      "hook": "Ops already emailed the workaround spreadsheet to 14 branch managers.",
+      "alt": "A cyclist skips partial returns, jams a stick in his own wheel, then wonders why inventory went negative.",
+      "tags": [
+        "process mapping",
+        "edge case",
+        "Bike Fall"
+      ],
+      "width": 1080,
+      "height": 1469,
+      "version": "v3-72773f125e39",
+      "image": "memes/business-analyst/half-pallet-return.png",
+      "imageSha256": "72773f125e392772d88a1807eb659ac7a989ea6da4dab787c88ac305493143c7",
+      "preview": "previews/business-analyst/half-pallet-return-360.webp",
+      "previewSha256": "05204cffd419728ef3c25e75881dc0328576c1aa240493131cbecd01071cbd0f",
+      "source": {
+        "name": "Bike Fall",
+        "urls": [
+          "https://imgflip.com/memetemplate/79132341",
+          "https://i.imgflip.com/1b42wl.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M072",
+      "slug": "acceptance-receiver-invoice",
+      "batch": 3,
+      "role": "pm",
+      "title": "Who approves this invoice?",
+      "hook": "Finance sent a 30-day overdue notice and everyone suddenly became a silent observer.",
+      "alt": "A bundled-up man in the snow is once again asking who owns this invoice.",
+      "tags": [
+        "approval",
+        "billing",
+        "Bernie I Am Once Again Asking For Your Support"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-4a24ba042ad8",
+      "image": "memes/project-management/acceptance-receiver-invoice.png",
+      "imageSha256": "4a24ba042ad828c3c53e41891dba35929b35adb28965b36f74916428f663ae05",
+      "preview": "previews/project-management/acceptance-receiver-invoice-360.webp",
+      "previewSha256": "e0f2ff99c38ec91181a926433f179dae4615b2ffe8cecfe1ab81346fcc732a8e",
+      "source": {
+        "name": "Bernie I Am Once Again Asking For Your Support",
+        "urls": [
+          "https://imgflip.com/memetemplate/222403160",
+          "https://i.imgflip.com/3oevdk.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M075",
+      "slug": "two-people-share-last-cable",
+      "batch": 3,
+      "role": "cross-role",
+      "title": "Whose bug is it?",
+      "hook": "The dependency has been marked Blocked By Other Team since last quarter.",
+      "alt": "Patrick pushes a crowd one way for a frontend bug, then the other way for a backend bug.",
+      "tags": [
+        "handoff",
+        "ownership",
+        "defect",
+        "Push it somewhere else Patrick"
+      ],
+      "width": 1080,
+      "height": 1901,
+      "version": "v3-b76dda1d99b1",
+      "image": "memes/cross-role/two-people-share-last-cable.png",
+      "imageSha256": "b76dda1d99b15d8e5b078792452fc93619584f406e8ac3c4b4d8deb029b318e2",
+      "preview": "previews/cross-role/two-people-share-last-cable-360.webp",
+      "previewSha256": "b6031c20fbdef9638d85da70f33329e38d3c5d5cd51ad8a66ada1da9d93995db",
+      "source": {
+        "name": "Push it somewhere else Patrick",
+        "urls": [
+          "https://knowyourmeme.com/memes/push-it-somewhere-else-patrick",
+          "https://api.memegen.link/images/patrick.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M054",
+      "slug": "reseller-account-owned",
+      "batch": 3,
+      "role": "presales",
+      "title": "Two partners, one deal registration",
+      "hook": "Neither partner’s spoken to the customer since February.",
+      "alt": "Two partners want the same deal registration. A man offers to freeze pricing until the client buys direct.",
+      "tags": [
+        "reseller",
+        "channel conflict",
+        "Pawn Stars Best I Can Do"
+      ],
+      "width": 1080,
+      "height": 610,
+      "version": "v3-5ed724939abe",
+      "image": "memes/presales/reseller-account-owned.png",
+      "imageSha256": "5ed724939abe5127b52c308aa16f7c2698ee0e9fb0fa0bb6fe1ff6c06cc6e8bf",
+      "preview": "previews/presales/reseller-account-owned-360.webp",
+      "previewSha256": "cddc0b7d32d1db80a4f376c71aa28bf19bae1bb175b0f5476a49dff85ceb1a75",
+      "source": {
+        "name": "Pawn Stars Best I Can Do",
+        "urls": [
+          "https://imgflip.com/memetemplate/77045868",
+          "https://i.imgflip.com/19vcz0.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M062",
+      "slug": "technical-reuse-markings",
+      "batch": 3,
+      "role": "bid",
+      "title": "The evidence library kept the old asset tag",
+      "hook": "Nobody zoomed into the corner until the client's auditor did.",
+      "alt": "Someone whispers that the reused photo still shows the old asset tag. The listener gets goosebumps.",
+      "tags": [
+        "proposal reuse",
+        "evidence",
+        "Whisper and Goosebumps"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "version": "v3-83d21af2d34e",
+      "image": "memes/bid-and-proposal/technical-reuse-markings.png",
+      "imageSha256": "83d21af2d34ef3ea6a8e48ff66187aa2896e068fd19276579f9b2232b372460d",
+      "preview": "previews/bid-and-proposal/technical-reuse-markings-360.webp",
+      "previewSha256": "b2256df10cd4884cd554c381e5113bab63001bcf6b7bf23a8811046094dda625",
+      "source": {
+        "name": "Whisper and Goosebumps",
+        "urls": [
+          "https://imgflip.com/memetemplate/101956210",
+          "https://i.imgflip.com/1op9wy.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M068",
+      "slug": "definition-as-body",
+      "batch": 3,
+      "role": "ba",
+      "title": "The edge case that happens every morning",
+      "hook": "Sitting two chairs away with the approval ticket still open.",
+      "alt": "Kermit quietly sips tea after hearing “We never do manual exceptions.” He processed one himself.",
+      "tags": [
+        "workaround",
+        "workflow",
+        "But That's None of My Business"
+      ],
+      "width": 1080,
+      "height": 759,
+      "version": "v3-dd12454294b5",
+      "image": "memes/business-analyst/definition-as-body.png",
+      "imageSha256": "dd12454294b53d24a81bf8e0cd830f7fa0279f566b774c23a3e00c70bcabd1bc",
+      "preview": "previews/business-analyst/definition-as-body-360.webp",
+      "previewSha256": "cd93f8f3b973019243cb28213b1e46bc234afd59f81b123304560e31d0a70de1",
+      "source": {
+        "name": "But That's None of My Business",
+        "urls": [
+          "https://knowyourmeme.com/memes/kermit-sipping-tea-but-thats-none-of-my-business",
+          "https://api.memegen.link/images/kermit.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M073",
+      "slug": "recovery-same-plan",
+      "batch": 3,
+      "role": "pm",
+      "title": "The recovery plan needs a retired switch",
+      "hook": "Nobody caught it because the last two failover drills were done in PowerPoint.",
+      "alt": "A man slaps tape on a leaking tank. The disaster recovery plan says to fail over to a switch removed in 2023.",
+      "tags": [
+        "DR runbook",
+        "outage",
+        "Flex Tape"
+      ],
+      "width": 1080,
+      "height": 1212,
+      "version": "v3-8f2ef0fec5e3",
+      "image": "memes/project-management/recovery-same-plan.png",
+      "imageSha256": "8f2ef0fec5e38f5ba13f6eb121713ae0de032df63d0590f3b762999a5ca6b35b",
+      "preview": "previews/project-management/recovery-same-plan-360.webp",
+      "previewSha256": "adcac22152bf5014b38a142df37065f8c14516a69b3bd9ed1e87b07f79149634",
+      "source": {
+        "name": "Flex Tape",
+        "urls": [
+          "https://imgflip.com/memetemplate/166969924",
+          "https://i.imgflip.com/2reqtg.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M056",
+      "slug": "onsite-no-field-power",
+      "batch": 3,
+      "role": "presales",
+      "title": "The demo after one power flicker",
+      "hook": "Passed every bench test. Nobody checked if the client had a UPS.",
+      "alt": "A lab demo on a UPS puts Shaq to sleep. One flicker of site power makes his eyes light up.",
+      "tags": [
+        "backup power",
+        "site survey",
+        "Sleeping Shaq"
+      ],
+      "width": 1080,
+      "height": 1065,
+      "version": "v3-6e479c2771af",
+      "image": "memes/presales/onsite-no-field-power.png",
+      "imageSha256": "6e479c2771afab58ed8199f829b4820e3693bdb119bc639d459b979c6209c1fa",
+      "preview": "previews/presales/onsite-no-field-power-360.webp",
+      "previewSha256": "f9d97a6a400b67f1aafccd62df6899e91d7abfc3ed6af95108946dbcbb3c0f70",
+      "source": {
+        "name": "Sleeping Shaq",
+        "urls": [
+          "https://imgflip.com/memetemplate/99683372",
+          "https://i.imgflip.com/1nck6k.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M063",
+      "slug": "past-performance-warranty",
+      "batch": 3,
+      "role": "bid",
+      "title": "The reference project is still under repair",
+      "hook": "Please do not call the reference contact on slide six.",
+      "alt": "SpongeBob mocks a supposedly completed reference project that still needs warranty work.",
+      "tags": [
+        "past performance",
+        "case study",
+        "Mocking Spongebob"
+      ],
+      "width": 1080,
+      "height": 760,
+      "version": "v3-33b18fb7a280",
+      "image": "memes/bid-and-proposal/past-performance-warranty.png",
+      "imageSha256": "33b18fb7a280daceac15f1d6998f676f151311e159d4846b63f9e2992d4abe88",
+      "preview": "previews/bid-and-proposal/past-performance-warranty-360.webp",
+      "previewSha256": "3e21fdcb49b2b5338e5d15ee03834058dbbf73dba8529988b6b00fc41270b99f",
+      "source": {
+        "name": "Mocking Spongebob",
+        "urls": [
+          "https://imgflip.com/memetemplate/102156234",
+          "https://i.imgflip.com/1otk96.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M069",
+      "slug": "field-trial-works-once",
+      "batch": 3,
+      "role": "ba",
+      "title": "Four failed runs in a row",
+      "hook": "We only counted the run that passed.",
+      "alt": "QA scowls after four failed runs. The smiling BA calls the result repeatable.",
+      "tags": [
+        "acceptance criteria",
+        "testing",
+        "First Try!"
+      ],
+      "width": 1080,
+      "height": 795,
+      "version": "v3-5cf1f8f0fa6c",
+      "image": "memes/business-analyst/field-trial-works-once.png",
+      "imageSha256": "5cf1f8f0fa6c4001572745cda7ecffd9fc741566fc32937cc55b8a7992adf52a",
+      "preview": "previews/business-analyst/field-trial-works-once-360.webp",
+      "previewSha256": "c5201921268289667d10d8319e5d9f0c6907800907d5723a93be26c4fa2eab35",
+      "source": {
+        "name": "First Try!",
+        "urls": [
+          "https://www.youtube.com/watch?v=44-RsrF_V_w",
+          "https://api.memegen.link/images/firsttry.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M057",
+      "slug": "vendor-oversize-crate",
+      "batch": 3,
+      "role": "presales",
+      "title": "The crate that won’t fit down the hall",
+      "hook": "Loading dock team staring at the freight elevator dimensions right now.",
+      "alt": "A tiny, squashed man stands between two facts. The machine shipped in one crate and the hallway needs it in three pieces.",
+      "tags": [
+        "installation",
+        "site survey",
+        "fit",
+        "Mini Keanu Reeves"
+      ],
+      "width": 1080,
+      "height": 608,
+      "version": "v3-6f69a8ee8513",
+      "image": "memes/presales/vendor-oversize-crate.png",
+      "imageSha256": "6f69a8ee8513343c3a1d7e0424cfc81ceab4ef7ff6a2c0d44163fda57e796f7d",
+      "preview": "previews/presales/vendor-oversize-crate-360.webp",
+      "previewSha256": "2d74cc6f20ad6747740375aba34e99f2fffcad02db6778359debd350979caa1e",
+      "source": {
+        "name": "Mini Keanu Reeves",
+        "urls": [
+          "https://knowyourmeme.com/memes/mini-keanu-reeves",
+          "https://api.memegen.link/images/mini-keanu.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M064",
+      "slug": "honest-assumptions-list",
+      "batch": 3,
+      "role": "bid",
+      "title": "How freight became a guarantee",
+      "hook": "One redline turned our shipping carrier into an insurance company.",
+      "alt": "A woman grimaces at standard freight in the quote, then raises an eyebrow at the zero-damage guarantee in the contract.",
+      "tags": [
+        "assumptions",
+        "scope",
+        "Kombucha Girl"
+      ],
+      "width": 1080,
+      "height": 929,
+      "version": "v3-f4db1db781e6",
+      "image": "memes/bid-and-proposal/honest-assumptions-list.png",
+      "imageSha256": "f4db1db781e66f49086bf9115572e189c29bfec892b0652f91dd796128765e46",
+      "preview": "previews/bid-and-proposal/honest-assumptions-list-360.webp",
+      "previewSha256": "1a1d674344403c52250647d0955d1a9275fe7ea60615d4be1efba6b8dd3a74bd",
+      "source": {
+        "name": "Kombucha Girl",
+        "urls": [
+          "https://www.buzzfeed.com/daniellaemanuel/woman-trying-kombucha-meme",
+          "https://api.memegen.link/images/kombucha.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M058",
+      "slug": "estimator-no-review",
+      "batch": 3,
+      "role": "presales",
+      "title": "My own independent estimate",
+      "hook": "Peer-reviewed my own spreadsheet and agreed with every single number.",
+      "alt": "A man toasts the independent estimator. It’s him with a different email signature.",
+      "tags": [
+        "effort estimate",
+        "peer review",
+        "Leonardo Dicaprio Cheers"
+      ],
+      "width": 1080,
+      "height": 720,
+      "version": "v3-b297203a4d85",
+      "image": "memes/presales/estimator-no-review.png",
+      "imageSha256": "b297203a4d85cda09256aae3c74f35bbd5c4264963bcbd28ce135f9d663fcc65",
+      "preview": "previews/presales/estimator-no-review-360.webp",
+      "previewSha256": "28d4fcdcc282e44541c9d53a2e3eb719757727d8ced350dc62daf0706e856c07",
+      "source": {
+        "name": "Leonardo Dicaprio Cheers",
+        "urls": [
+          "https://imgflip.com/memetemplate/5496396",
+          "https://i.imgflip.com/39t1o.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M076",
+      "slug": "supplier-model-retired",
+      "batch": 4,
+      "role": "presales",
+      "title": "Windows 7 on the current equipment list",
+      "hook": "Version 14_FINAL_2026 still lists Internet Explorer 8 under browser prerequisites.",
+      "alt": "A bewildered man asks what year it is when the new bill of materials requires Windows 7.",
+      "tags": [
+        "BOM",
+        "legacy software",
+        "What Year Is It?"
+      ],
+      "width": 1080,
+      "height": 805,
+      "version": "v3-2b4a5ab2eb81",
+      "image": "memes/presales/supplier-model-retired.png",
+      "imageSha256": "2b4a5ab2eb813a94e48b5f1efff53d6c10ec40d3597ad38b9ce91f5af4f7f5bb",
+      "preview": "previews/presales/supplier-model-retired-360.webp",
+      "previewSha256": "467e3412deba71c8101d5b0df49163bf401e3d50981ee6f842f5b77336a49d34",
+      "source": {
+        "name": "What Year Is It?",
+        "urls": [
+          "https://knowyourmeme.com/memes/what-year-is-it",
+          "https://api.memegen.link/images/whatyear.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M083",
+      "slug": "reference-dead-lease",
+      "batch": 4,
+      "role": "bid",
+      "title": "The tender reference left the company",
+      "hook": "The reference email bounced and the RFP deadline is in two hours.",
+      "alt": "A man in a red hat asks for more client references who still work at the company.",
+      "tags": [
+        "past performance",
+        "tender",
+        "Y'all Got Any More Of That"
+      ],
+      "width": 1080,
+      "height": 848,
+      "version": "v3-afbf662aa454",
+      "image": "memes/bid-and-proposal/reference-dead-lease.png",
+      "imageSha256": "afbf662aa454101e7ba73a14099a4c926e4ffa9ba536fc4f3be919000e126c9c",
+      "preview": "previews/bid-and-proposal/reference-dead-lease-360.webp",
+      "previewSha256": "57c563d799aa93134d3b9371290be5ca3a8ec1c6ac993c7f6de73c6567e839f2",
+      "source": {
+        "name": "Y'all Got Any More Of That",
+        "urls": [
+          "https://imgflip.com/memetemplate/124055727",
+          "https://i.imgflip.com/21uy0f.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M089",
+      "slug": "timezone-order-stamp",
+      "batch": 4,
+      "role": "ba",
+      "title": "A sales spike or a time zone issue?",
+      "hook": "Yesterday's revenue depends on which dashboard tab you open first.",
+      "alt": "Fry squints at a sales spike and wonders whether the report is still in UTC.",
+      "tags": [
+        "time zone",
+        "reporting",
+        "Futurama Fry"
+      ],
+      "width": 1080,
+      "height": 810,
+      "version": "v3-531b52b88c62",
+      "image": "memes/business-analyst/timezone-order-stamp.png",
+      "imageSha256": "531b52b88c6244fb0798b8ae7cdba1673d98a27a1b2e9d8fa62487b0a6bcca85",
+      "preview": "previews/business-analyst/timezone-order-stamp-360.webp",
+      "previewSha256": "1944247feb6f9d0adabdb9686ad3789e9d430bfce0ae9273d0d0adbe50a88b68",
+      "source": {
+        "name": "Futurama Fry",
+        "urls": [
+          "https://imgflip.com/memetemplate/61520",
+          "https://i.imgflip.com/1bgw.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M079",
+      "slug": "blackout-onsite-promise",
+      "batch": 4,
+      "role": "pm",
+      "title": "Installation day meets lockout day",
+      "hook": "Three engineers drove four hours to meet a locked gate and a security guard.",
+      "alt": "A worker resets the “Days without installing on a lockout day” counter to zero.",
+      "tags": [
+        "site access",
+        "installation",
+        "schedule",
+        "0 days without (Lenny, Simpsons)"
+      ],
+      "width": 1080,
+      "height": 704,
+      "version": "v3-cb181e005405",
+      "image": "memes/project-management/blackout-onsite-promise.png",
+      "imageSha256": "cb181e0054053f43095de8d0c1610ac4ed985d357dcdb07561c9639045dc4eeb",
+      "preview": "previews/project-management/blackout-onsite-promise-360.webp",
+      "previewSha256": "c730c701c56761f46b57bc33eb1814cdbadf3a6035692edfa477cf5305651d90",
+      "source": {
+        "name": "0 days without (Lenny, Simpsons)",
+        "urls": [
+          "https://imgflip.com/memetemplate/427308417",
+          "https://i.imgflip.com/72epa9.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M098",
+      "slug": "people-one-net-one-owner",
+      "batch": 4,
+      "role": "cross-role",
+      "title": "The change request nobody owns",
+      "hook": "The ticket now has fourteen reassignments and zero lines of progress.",
+      "alt": "A seagull takes a deep breath as both teams deny owning a change request, then screams “Reassign it!”",
+      "tags": [
+        "ticket",
+        "ownership",
+        "Inhaling Seagull"
+      ],
+      "width": 1080,
+      "height": 2405,
+      "version": "v3-aacdc40cb57f",
+      "image": "memes/cross-role/people-one-net-one-owner.png",
+      "imageSha256": "aacdc40cb57fa57f93d665b1575a9982d4a3ea88fa53079f01c6a220abb051bf",
+      "preview": "previews/cross-role/people-one-net-one-owner-360.webp",
+      "previewSha256": "304a603816c53ff714cea29a6033bd4a634f64735371764d81ff725d20066919",
+      "source": {
+        "name": "Inhaling Seagull",
+        "urls": [
+          "https://imgflip.com/memetemplate/114585149",
+          "https://i.imgflip.com/1w7ygt.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M077",
+      "slug": "occupied-expansion-slot",
+      "batch": 4,
+      "role": "presales",
+      "title": "One spare slot on paper",
+      "hook": "The Visio diagram was from 2019 and nobody told the hardware team.",
+      "alt": "A fluffy cat throws up its paws after the site survey reveals all the reserved slots are full.",
+      "tags": [
+        "capacity",
+        "expansion",
+        "Persian Cat Room Guardian"
+      ],
+      "width": 1080,
+      "height": 1016,
+      "version": "v3-6046d2135089",
+      "image": "memes/presales/occupied-expansion-slot.png",
+      "imageSha256": "6046d2135089734a6c964d3cad8a9803b70dc371679d024b86e0b4f6e61b9605",
+      "preview": "previews/presales/occupied-expansion-slot-360.webp",
+      "previewSha256": "333fa92102556686120bb4adf1f0d2a043952bb9407767a103e8ed9b7c7af7bf",
+      "source": {
+        "name": "Persian Cat Room Guardian",
+        "urls": [
+          "https://knowyourmeme.com/memes/persian-cat-room-guardian",
+          "https://api.memegen.link/images/persian.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M084",
+      "slug": "warranty-parts-no-labor",
+      "batch": 4,
+      "role": "bid",
+      "title": "Parts-only warranty, full rebuild needed",
+      "hook": "The replacement capacitor is free, just sign this four-figure dispatch quote.",
+      "alt": "A man offers free parts in exchange for an annual maintenance fee. Labor costs $300 an hour.",
+      "tags": [
+        "warranty",
+        "contract",
+        "Trade Offer"
+      ],
+      "width": 1080,
+      "height": 1412,
+      "version": "v3-f527eae47cc6",
+      "image": "memes/bid-and-proposal/warranty-parts-no-labor.png",
+      "imageSha256": "f527eae47cc664de551fe93eb171dbb7c7dfc6a6790359092bfabda4346bc70f",
+      "preview": "previews/bid-and-proposal/warranty-parts-no-labor-360.webp",
+      "previewSha256": "20179f2343c54c0533e51b6bdf98b69656572fb9df255b3ea5e24c29d64e345a",
+      "source": {
+        "name": "Trade Offer",
+        "urls": [
+          "https://knowyourmeme.com/memes/trade-offer",
+          "https://api.memegen.link/images/trade.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M090",
+      "slug": "barcode-kitchen-scale",
+      "batch": 4,
+      "role": "ba",
+      "title": "Too light for the scale",
+      "hook": "The spec requires lab precision and the scale refuses to wake up.",
+      "alt": "A scale reads 0.00 grams as SpongeBob conjures a rainbow of pure imagination.",
+      "tags": [
+        "measurement",
+        "precision",
+        "Imagination Spongebob"
+      ],
+      "width": 1080,
+      "height": 791,
+      "version": "v3-84f535301bf2",
+      "image": "memes/business-analyst/barcode-kitchen-scale.png",
+      "imageSha256": "84f535301bf224630916e5250b5010c86912c14b994c5b8e6e76d8d93acdf3bf",
+      "preview": "previews/business-analyst/barcode-kitchen-scale-360.webp",
+      "previewSha256": "3ba86de3d41733c3fd20e1d4e0320dec7087f0071a737d7cc99dcb930f254a80",
+      "source": {
+        "name": "Imagination Spongebob",
+        "urls": [
+          "https://imgflip.com/memetemplate/163573",
+          "https://i.imgflip.com/3i7p.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M094",
+      "slug": "night-shift-go-live",
+      "batch": 4,
+      "role": "pm",
+      "title": "Midnight go-live, day shift only",
+      "hook": "Everyone approved the midnight window assuming someone else was awake.",
+      "alt": "A woman helps the midnight go-live along with a walker while asking who’s on call.",
+      "tags": [
+        "staffing",
+        "release",
+        "Sure Grandma, Let's Get You to Bed"
+      ],
+      "width": 1080,
+      "height": 965,
+      "version": "v3-7bbd8260132c",
+      "image": "memes/project-management/night-shift-go-live.png",
+      "imageSha256": "7bbd8260132c75180c41b4231b3ae426f0c5a285369d64c23047f17ee1f68eac",
+      "preview": "previews/project-management/night-shift-go-live-360.webp",
+      "previewSha256": "9cd0177df9f1ee83b0606d61ddd1bfd750872fa9054cd855855a417644da2bac",
+      "source": {
+        "name": "Sure Grandma, Let's Get You to Bed",
+        "urls": [
+          "https://knowyourmeme.com/memes/sure-grandma-lets-get-you-to-bed",
+          "https://api.memegen.link/images/bed.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M099",
+      "slug": "pilot-not-at-scale",
+      "batch": 4,
+      "role": "cross-role",
+      "title": "The pilot didn't cover normal volume",
+      "hook": "All 12 were on the same Wi-Fi.",
+      "alt": "A man screams as a tornado of day-one production traffic approaches. The pilot had 12 users.",
+      "tags": [
+        "load testing",
+        "scale",
+        "Here It Comes"
+      ],
+      "width": 1080,
+      "height": 598,
+      "version": "v3-c07a135e3af7",
+      "image": "memes/cross-role/pilot-not-at-scale.png",
+      "imageSha256": "c07a135e3af774f1258fddfcebc7bb152af9aa43f5e9e169ddc551a06e3b93a4",
+      "preview": "previews/cross-role/pilot-not-at-scale-360.webp",
+      "previewSha256": "041e3127b3e89da7d8025b0497c363090f7cc833165435b887aef610f07ebd50",
+      "source": {
+        "name": "Here It Comes",
+        "urls": [
+          "https://knowyourmeme.com/memes/tornado-selfie-here-it-comes",
+          "https://api.memegen.link/images/tornado.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M078",
+      "slug": "cable-meter-foot",
+      "batch": 4,
+      "role": "presales",
+      "title": "The conversion in the cable BOM",
+      "hook": "The customer now owns enough extra cabling to wire the parking garage.",
+      "alt": "A grinning schoolboy copies 100 feet from a datasheet and orders 100 meters of fiber.",
+      "tags": [
+        "BOM",
+        "units",
+        "cable",
+        "Bad Luck Brian"
+      ],
+      "width": 1080,
+      "height": 1278,
+      "version": "v3-ee06ff652d79",
+      "image": "memes/presales/cable-meter-foot.png",
+      "imageSha256": "ee06ff652d79e24ef044528759a155b69ae95aed58ba80f64de33d4d1ca5470d",
+      "preview": "previews/presales/cable-meter-foot-360.webp",
+      "previewSha256": "ea322e3e78c7e16ce571ef9c96754daa3192a3e424f7069cd9ca20357f0b6f6f",
+      "source": {
+        "name": "Bad Luck Brian",
+        "urls": [
+          "https://imgflip.com/memetemplate/61585",
+          "https://i.imgflip.com/1bip.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M085",
+      "slug": "wrong-appendix-pack",
+      "batch": 4,
+      "role": "bid",
+      "title": "The empty evidence folder",
+      "hook": "We attached a shortcut to someone’s desktop.",
+      "alt": "An evaluator pulls down her glasses to inspect APPENDIX_PROOF. The folder contains zero items.",
+      "tags": [
+        "bid evidence",
+        "attachments",
+        "Grandma Finds The Internet"
+      ],
+      "width": 1080,
+      "height": 810,
+      "version": "v3-b121960b0989",
+      "image": "memes/bid-and-proposal/wrong-appendix-pack.png",
+      "imageSha256": "b121960b09898c54522eb69e00a4f729c0c1a7157996f8c22a59ec0c48a2b1cb",
+      "preview": "previews/bid-and-proposal/wrong-appendix-pack-360.webp",
+      "previewSha256": "7c752a64574f09bd311e4b2c6e6ee0b0970502c39b13a58cd372dc5d1adf744b",
+      "source": {
+        "name": "Grandma Finds The Internet",
+        "urls": [
+          "https://imgflip.com/memetemplate/61556",
+          "https://i.imgflip.com/1bhw.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M091",
+      "slug": "release-date-logic",
+      "batch": 4,
+      "role": "ba",
+      "title": "The retired approver role",
+      "hook": "Nobody has held that title since 2022, yet UAT still needs their signoff.",
+      "alt": "A retired role in the BRD points at its own eyes and takes charge of approvals.",
+      "tags": [
+        "workflow",
+        "business requirements",
+        "I'm The Captain Now"
+      ],
+      "width": 1080,
+      "height": 791,
+      "version": "v3-f774d4f51fda",
+      "image": "memes/business-analyst/release-date-logic.png",
+      "imageSha256": "f774d4f51fda4e74d32fb67b29a03e162d5de3ce3a053ee88e3b380d3de827cd",
+      "preview": "previews/business-analyst/release-date-logic-360.webp",
+      "previewSha256": "a5461b068f83946d9f972157c9c2273ce292cc65304c23ac4a3ff1ab67eb90fc",
+      "source": {
+        "name": "I'm The Captain Now",
+        "urls": [
+          "https://imgflip.com/memetemplate/29562797",
+          "https://i.imgflip.com/hlmst.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M095",
+      "slug": "failover-pass-green",
+      "batch": 4,
+      "role": "pm",
+      "title": "The failover report is already green",
+      "hook": "The readiness tracker turned green before anyone booked the test environment.",
+      "alt": "A man taps his temple. The cutover drill can’t fail if someone marks it passed before it starts.",
+      "tags": [
+        "failover",
+        "readiness",
+        "Roll Safe"
+      ],
+      "width": 1080,
+      "height": 605,
+      "version": "v3-74336abf43e9",
+      "image": "memes/project-management/failover-pass-green.png",
+      "imageSha256": "74336abf43e949f339d374090f68549798eee9141e2c12813729ee78e7919cc7",
+      "preview": "previews/project-management/failover-pass-green-360.webp",
+      "previewSha256": "8059d5ffa4793dd48b3593cb988952fc8ef3f2d18b0b95a7789458aaca7f4fbf",
+      "source": {
+        "name": "Roll Safe",
+        "urls": [
+          "https://knowyourmeme.com/memes/roll-safe",
+          "https://api.memegen.link/images/rollsafe.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M100",
+      "slug": "dashboard-manual-feed",
+      "batch": 4,
+      "role": "cross-role",
+      "title": "The automated status report needed a person",
+      "hook": "Executives call it real-time analytics while Dave drags a CSV at 8 AM.",
+      "alt": "A dog in a tie sits at a laptop uploading final_v7.csv every Friday to keep the dashboard live.",
+      "tags": [
+        "status report",
+        "manual update",
+        "I Have No Idea What I'm Doing"
+      ],
+      "width": 1080,
+      "height": 689,
+      "version": "v3-2b400a12d724",
+      "image": "memes/cross-role/dashboard-manual-feed.png",
+      "imageSha256": "2b400a12d7247fd015b1e83c4d0d9bc38c3aa2725a4d059db53c9e9f4c498ea2",
+      "preview": "previews/cross-role/dashboard-manual-feed-360.webp",
+      "previewSha256": "ae116c614b8ac24c4f93767be74aa84d7e8e60b780330f8a07293660da78d8ba",
+      "source": {
+        "name": "I Have No Idea What I'm Doing",
+        "urls": [
+          "https://knowyourmeme.com/memes/i-have-no-idea-what-im-doing",
+          "https://api.memegen.link/images/noidea.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M080",
+      "slug": "load-limit-three-people",
+      "batch": 4,
+      "role": "presales",
+      "title": "The missing load calculation",
+      "hook": "Nobody checked the ceiling rating, so now Dave is a structural column.",
+      "alt": "Field technicians shield a sleeping man from gravity after someone skipped the load calculation.",
+      "tags": [
+        "structural",
+        "site survey",
+        "Soldier protecting sleeping child"
+      ],
+      "width": 1080,
+      "height": 880,
+      "version": "v3-a3f33d8cb9af",
+      "image": "memes/presales/load-limit-three-people.png",
+      "imageSha256": "a3f33d8cb9af5155cc3b66ba09ef2324e98c83d51afd2e502a9d5a204b152702",
+      "preview": "previews/presales/load-limit-three-people-360.webp",
+      "previewSha256": "f0a91ec5d39cc9cbf13b6eddc54126c046cfc0e02926a8be52419d104a95c85e",
+      "source": {
+        "name": "Soldier protecting sleeping child",
+        "urls": [
+          "https://imgflip.com/memetemplate/171305372",
+          "https://i.imgflip.com/2tzo2k.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M086",
+      "slug": "needed-signature-witness",
+      "batch": 4,
+      "role": "bid",
+      "title": "The tender declaration needs a witness",
+      "hook": "Submitted three minutes before deadline and nobody checked page forty-two.",
+      "alt": "A partygoer stands alone, thinking about the witness line everyone left blank.",
+      "tags": [
+        "tender",
+        "signature",
+        "declaration",
+        "They don't know"
+      ],
+      "width": 1080,
+      "height": 1084,
+      "version": "v3-027c96d60fc7",
+      "image": "memes/bid-and-proposal/needed-signature-witness.png",
+      "imageSha256": "027c96d60fc7acff766216c0d582626105c36ebeb9a0455546c24c1ef4189825",
+      "preview": "previews/bid-and-proposal/needed-signature-witness-360.webp",
+      "previewSha256": "2230b7b590c709174a0669b5422b1e7e46a2112a2fdeee1f981598e0710b2e7f",
+      "source": {
+        "name": "They don't know",
+        "urls": [
+          "https://imgflip.com/memetemplate/284929871",
+          "https://i.imgflip.com/4pn1an.png"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M092",
+      "slug": "button-same-color",
+      "batch": 4,
+      "role": "ba",
+      "title": "Which stop button?",
+      "hook": "The test script just said press stop and verify halt.",
+      "alt": "A stunned man in a red suit discovers that the stop button halted the entire plant.",
+      "tags": [
+        "acceptance criteria",
+        "testing",
+        "I Immediately Regret This Decision!"
+      ],
+      "width": 1080,
+      "height": 966,
+      "version": "v3-f2b0d60e5609",
+      "image": "memes/business-analyst/button-same-color.png",
+      "imageSha256": "f2b0d60e56096723bb02fca46b625fffeb92ff4d7c50fef73a4be326634841ed",
+      "preview": "previews/business-analyst/button-same-color-360.webp",
+      "previewSha256": "c84600b886549c4aa83edaea25ed73063433856a9b1fe23381ba3bd7891149d2",
+      "source": {
+        "name": "I Immediately Regret This Decision!",
+        "urls": [
+          "https://www.youtube.com/watch?v=gd9ltJGykYc",
+          "https://api.memegen.link/images/regret.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M096",
+      "slug": "rollback-owner-retired",
+      "batch": 4,
+      "role": "pm",
+      "title": "The backup belonged to someone who left",
+      "hook": "Six months of automated snapshots died with Dave's old login.",
+      "alt": "A banker announces that the backups are gone as soon as IT revokes a former employee’s account.",
+      "tags": [
+        "ownership",
+        "offboarding",
+        "And It's Gone"
+      ],
+      "width": 1080,
+      "height": 848,
+      "version": "v3-00bda71c0b10",
+      "image": "memes/project-management/rollback-owner-retired.png",
+      "imageSha256": "00bda71c0b10dc992109887739ebe009ed8885e88040695487c704e3ac34c1e2",
+      "preview": "previews/project-management/rollback-owner-retired-360.webp",
+      "previewSha256": "0c436fc3807d56dfbf3bcb5b35bbc25676188e007497658f50fc64399056af07",
+      "source": {
+        "name": "And It's Gone",
+        "urls": [
+          "https://knowyourmeme.com/memes/and-its-gone",
+          "https://api.memegen.link/images/gone.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M081",
+      "slug": "full-feature-with-empty-package",
+      "batch": 4,
+      "role": "presales",
+      "title": "Is the optional module included?",
+      "hook": "Procurement found the asterisk on page 47 five minutes before contract signature.",
+      "alt": "A man points at a butterfly labeled “Optional module” and asks whether it’s included.",
+      "tags": [
+        "licensing",
+        "proposal",
+        "Is This a Pigeon?"
+      ],
+      "width": 1080,
+      "height": 649,
+      "version": "v3-f66f8ece91a9",
+      "image": "memes/presales/full-feature-with-empty-package.png",
+      "imageSha256": "f66f8ece91a90a57f6398cb0d6f331f757b06d35ca45ac7b51ee41d06f050e0f",
+      "preview": "previews/presales/full-feature-with-empty-package-360.webp",
+      "previewSha256": "812d0447eef48865f84822d50480d2442bd4c63d0f90badcebb0f18d6250abdd",
+      "source": {
+        "name": "Is This a Pigeon?",
+        "urls": [
+          "https://knowyourmeme.com/memes/is-this-a-pigeon",
+          "https://api.memegen.link/images/pigeon.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M087",
+      "slug": "inspection-label-sme",
+      "batch": 4,
+      "role": "bid",
+      "title": "Six pixels and a serial number",
+      "hook": "Zooming in four hundred percent just makes the pixels bigger.",
+      "alt": "A smiling bidder presents a blur as proof of the serial number.",
+      "tags": [
+        "photo",
+        "compliance",
+        "evidence",
+        "You know, I'm something of a scientist myself"
+      ],
+      "width": 1080,
+      "height": 540,
+      "version": "v3-6f62c1cc95f2",
+      "image": "memes/bid-and-proposal/inspection-label-sme.png",
+      "imageSha256": "6f62c1cc95f2da74116a23568bdca8a8d29c7b91c6451dc8f669f7beed9a79db",
+      "preview": "previews/bid-and-proposal/inspection-label-sme-360.webp",
+      "previewSha256": "dd91477cb9390572b39b9b679c72b2c3e66b16753e0882e3f118b52a4d3df35c",
+      "source": {
+        "name": "You know, I'm something of a scientist myself",
+        "urls": [
+          "https://imgflip.com/memetemplate/133946291",
+          "https://i.imgflip.com/27qxmb.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M093",
+      "slug": "piggyback-exception",
+      "batch": 4,
+      "role": "ba",
+      "title": "The workaround needs another workaround",
+      "hook": "Nothing on earth is more permanent than a temporary SOP appendix.",
+      "alt": "A grinning man announces that the workaround is now official and both workflows need maintenance.",
+      "tags": [
+        "gap analysis",
+        "SOP",
+        "Xzibit Yo Dawg"
+      ],
+      "width": 1080,
+      "height": 720,
+      "version": "v3-9f7e5e5834ad",
+      "image": "memes/business-analyst/piggyback-exception.png",
+      "imageSha256": "9f7e5e5834ad2133872b5785098bb0739b3685713659572a3f8c4f86bbdcc4d8",
+      "preview": "previews/business-analyst/piggyback-exception-360.webp",
+      "previewSha256": "bb9bb646294eeb89ee59afbc893c395b9b1c547bb0e827a782430b699ebe5a46",
+      "source": {
+        "name": "Xzibit Yo Dawg",
+        "urls": [
+          "https://knowyourmeme.com/memes/xzibit-yo-dawg",
+          "https://api.memegen.link/images/yodawg.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M097",
+      "slug": "install-certificate-smeared",
+      "batch": 4,
+      "role": "pm",
+      "title": "The installation record stayed onsite",
+      "hook": "Three hours away and the wet-ink signoff is still on reception's desk.",
+      "alt": "A distraught man checks his bag at the next job site and realizes he left the signed form behind.",
+      "tags": [
+        "installation",
+        "acceptance",
+        "signoff",
+        "Milk Was a Bad Choice"
+      ],
+      "width": 1080,
+      "height": 862,
+      "version": "v3-9af8ac9ecba9",
+      "image": "memes/project-management/install-certificate-smeared.png",
+      "imageSha256": "9af8ac9ecba9fa0556e7820c42146840ce12fd7e2359946a48498df495c6605b",
+      "preview": "previews/project-management/install-certificate-smeared-360.webp",
+      "previewSha256": "5bbc6831f3f6e62e79ed075f3ba7c962711ad51df4c1e79ab3a0a73f159bfbf8",
+      "source": {
+        "name": "Milk Was a Bad Choice",
+        "urls": [
+          "https://www.youtube.com/watch?v=DeY0yPqibb0",
+          "https://api.memegen.link/images/badchoice.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M082",
+      "slug": "demo-with-same-id",
+      "batch": 4,
+      "role": "presales",
+      "title": "Testing user permissions as an admin",
+      "hook": "Everything worked flawlessly until the client logged in without root access.",
+      "alt": "A car marked “Live demo” swerves across the highway from the user role lane to the admin exit.",
+      "tags": [
+        "permissions",
+        "access",
+        "Left Exit 12 Off Ramp"
+      ],
+      "width": 1080,
+      "height": 1031,
+      "version": "v3-484b02078c7f",
+      "image": "memes/presales/demo-with-same-id.png",
+      "imageSha256": "484b02078c7f252a154fc469005c378c37b1a371ebd2f657cdaf74b6ab462216",
+      "preview": "previews/presales/demo-with-same-id-360.webp",
+      "previewSha256": "7b443b0be8aaca27d0c08e33fcca9b8a3bd8c594fafba3dc25f7e8e1c93a5cd9",
+      "source": {
+        "name": "Left Exit 12 Off Ramp",
+        "urls": [
+          "https://imgflip.com/memetemplate/124822590",
+          "https://i.imgflip.com/22bdq6.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    },
+    {
+      "id": "M088",
+      "slug": "mandatory-appendix-float",
+      "batch": 4,
+      "role": "bid",
+      "title": "On-site pricing without an address",
+      "hook": "Turns out the project site is two ferries past the airport.",
+      "alt": "A man invites passersby to challenge his claim that bidders can price on-site work without an address.",
+      "tags": [
+        "site location",
+        "tender",
+        "field support",
+        "Change My Mind"
+      ],
+      "width": 1080,
+      "height": 809,
+      "version": "v3-71cd5065bf64",
+      "image": "memes/bid-and-proposal/mandatory-appendix-float.png",
+      "imageSha256": "71cd5065bf644f4bae00cf5a2a21187c342e884bdc8692e357eb5ec4935f0088",
+      "preview": "previews/bid-and-proposal/mandatory-appendix-float-360.webp",
+      "previewSha256": "a3fe440cbc229f24dd7ddabdec24dde235bf271c5ace69b92b41d26d6a8a0064",
+      "source": {
+        "name": "Change My Mind",
+        "urls": [
+          "https://imgflip.com/memetemplate/129242436",
+          "https://i.imgflip.com/24y43o.jpg"
+        ],
+        "releaseStatus": "review-required"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "key": "all",
+      "slug": "",
+      "label": "All",
+      "shortLabel": "All",
+      "heading": "Project",
+      "seoTitle": "Project Memes for Client-Facing Teams",
+      "description": "Browse and download memes about client projects for presales, bid, business analysis and delivery teams.",
+      "index": true
+    },
+    {
+      "key": "presales",
+      "slug": "presales",
+      "label": "Presales",
+      "shortLabel": "Presales",
+      "heading": "Sales Engineer",
+      "seoTitle": "Sales Engineer Memes for Presales Teams",
+      "description": "Memes for sales engineers and solution consultants about live demos, technical discovery and the promises made on sales calls.",
+      "index": true
+    },
+    {
+      "key": "bid",
+      "slug": "bid-and-proposal",
+      "label": "Bid & Proposal",
+      "shortLabel": "Bids",
+      "heading": "RFP & Proposal",
+      "seoTitle": "RFP & Proposal Memes",
+      "description": "RFP and proposal memes about Friday tender drops, bid decisions, security questionnaires and the last minutes before submission.",
+      "index": true
+    },
+    {
+      "key": "ba",
+      "slug": "business-analyst",
+      "label": "Business Analyst",
+      "shortLabel": "Analysts",
+      "heading": "Business Analyst",
+      "seoTitle": "Business Analyst Memes",
+      "description": "Memes for business analysts about requirements workshops, conflicting stakeholder requests and tracing scope through delivery.",
+      "index": true
+    },
+    {
+      "key": "pm",
+      "slug": "project-management",
+      "label": "PM & Delivery",
+      "shortLabel": "Delivery",
+      "heading": "Project Manager",
+      "seoTitle": "Project Manager Memes",
+      "description": "Project management memes about scope creep, delivery handoffs and the quiet optimism of a go-live plan.",
+      "index": true
+    },
+    {
+      "key": "cross-role",
+      "slug": "cross-role",
+      "label": "Cross-Role",
+      "shortLabel": "Cross-Role",
+      "heading": "Cross-Role",
+      "seoTitle": "Cross-Role Memes",
+      "description": "Memes about the meetings and handoffs that bring client project teams together.",
+      "index": false
+    }
+  ],
+  "archiveCommit": "7a9ed34dd9d618645d99fa6fd7d7e2986fb5d0a9"
+}
